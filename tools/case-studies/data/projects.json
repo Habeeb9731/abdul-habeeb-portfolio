@@ -877,6 +877,168 @@
   }
  },
  {
+  "slug": "adash-architects",
+  "title": "Adash Architects",
+  "label": "Web · Architecture",
+  "summary": "A new website for an architecture and interior studio in Karnataka, India, built around 13 project case studies from the studio’s own renders.",
+  "hero": "/public/resources/case-studies/adash-hero.jpg",
+  "thumb": "/public/resources/projects/adash-site.jpg",
+  "live": "https://adasharchitects.com/",
+  "repo": "https://github.com/Habeeb9731/adash-architects",
+  "meta": [
+   [
+    "Role",
+    "Web design &amp; development"
+   ],
+   [
+    "Timeline",
+    "2026"
+   ],
+   [
+    "Type",
+    "Client project"
+   ],
+   [
+    "Stack",
+    "Astro, Tailwind CSS, TypeScript"
+   ]
+  ],
+  "ov_h": "An architecture studio is judged by its work. <span>The site had to show it at full size.</span>",
+  "ov_p": "Adash Architects designs homes, interiors and public buildings from offices in Bengaluru and Puttur. I rebuilt their website from scratch: a calm, photo-led design where every project gets its own case study, the renders open full screen, and a client can get in touch on WhatsApp in one tap.",
+  "ov_img": [
+   "/public/resources/case-studies/adash-home.jpg",
+   "The homepage hero, with services and a strip of recent projects."
+  ],
+  "challenge": [
+   "A portfolio buried in old pages",
+   [
+    "The old site showed little of the studio’s work, and the project pages had no detail.",
+    "The portfolio is large, high-resolution renders, which can make a site slow on phones.",
+    "Clients in India mostly reach a studio by phone or WhatsApp, not by email forms."
+   ]
+  ],
+  "solution": [
+   "Every project, properly presented",
+   [
+    "13 project case studies with the studio’s own renders, a summary and scope, filterable by type from homes to hospitals.",
+    "A build step turns every photo into responsive WebP sizes, so phones load small images and large screens get sharp ones.",
+    "WhatsApp, phone and both offices are one tap away on every page, and the old page addresses redirect to the new ones."
+   ]
+  ],
+  "features": [
+   [
+    "layers",
+    "Project case studies",
+    "13 projects with a summary, category, scope and a photo set, plus a full-photo “Next project” card at the end of each."
+   ],
+   [
+    "camera",
+    "Full-screen viewer",
+    "Renders open full screen with zoom, pan and keyboard controls, and each photo or a whole project can be downloaded."
+   ],
+   [
+    "phone",
+    "One tap to the studio",
+    "WhatsApp with a ready-written message, phone, email and map links to both offices."
+   ]
+  ],
+  "phone": [
+   "/public/resources/case-studies/adash-mobile.jpg",
+   "Built for the phone",
+   "On small screens the navigation folds into a pill menu and recent projects become a swipeable strip under the headline."
+  ],
+  "points": [
+   "Swipeable strip of recent projects",
+   "Service tags under the headline",
+   "Menu folded into the logo pill"
+  ],
+  "gallery": [
+   [
+    "/public/resources/case-studies/adash-projects.jpg",
+    "All 13 projects, filterable by type",
+    false
+   ],
+   [
+    "/public/resources/case-studies/adash-project.jpg",
+    "Each project opens its own case study",
+    false
+   ],
+   [
+    "/public/resources/case-studies/adash-viewer.jpg",
+    "A full-screen viewer with downloads for every render",
+    true
+   ]
+  ],
+  "tech": [
+   [
+    "Frontend",
+    "Astro static site with Tailwind CSS and TypeScript, and motion that respects reduced-motion settings."
+   ],
+   [
+    "Images",
+    "A sharp build script makes WebP variants from 480 to 2400 px, and fflate packs each project’s photos into a download."
+   ],
+   [
+    "SEO",
+    "Unique titles and descriptions, Open Graph tags, LocalBusiness structured data, a sitemap and redirects from the old URLs."
+   ],
+   [
+    "Hosting",
+    "Deployed on Cloudflare and live at adasharchitects.com."
+   ]
+  ],
+  "stack": [
+   "Astro",
+   "Tailwind CSS",
+   "TypeScript",
+   "sharp",
+   "Cloudflare"
+  ],
+  "learned": "Most of the work was content, not code. Sorting the studio’s renders into 13 clear case studies did more for the site than any animation, and I left out statistics the studio couldn’t back up rather than invent a stats row.",
+  "de": {
+   "label": "Web · Architektur",
+   "summary": "Eine neue Website für ein Architektur- und Innenarchitekturbüro in Karnataka, Indien, aufgebaut um 13 Projekt-Fallstudien mit den eigenen Renderings des Büros.",
+   "meta0": "Webdesign &amp; Entwicklung",
+   "meta1": "2026",
+   "meta2": "Kundenprojekt",
+   "meta3": "Astro, Tailwind CSS, TypeScript",
+   "ov_h": "Ein Architekturbüro wird an seinen Projekten gemessen. <span>Die Website musste sie in voller Größe zeigen.</span>",
+   "ov_p": "Adash Architects entwirft Häuser, Interieurs und öffentliche Gebäude von Büros in Bengaluru und Puttur aus. Ich habe die Website von Grund auf neu gebaut: ein ruhiges, bildgeführtes Design, in dem jedes Projekt eine eigene Fallstudie bekommt, die Renderings im Vollbild öffnen und Kunden das Büro mit einem Tippen über WhatsApp erreichen.",
+   "ov_cap": "Der Hero-Bereich der Startseite mit Leistungen und einer Leiste aktueller Projekte.",
+   "ch_t": "Ein Portfolio, versteckt in alten Seiten",
+   "ch0": "Die alte Website zeigte wenig von den Arbeiten des Büros, und die Projektseiten hatten kaum Details.",
+   "ch1": "Das Portfolio besteht aus großen, hochauflösenden Renderings, die eine Website auf dem Handy langsam machen können.",
+   "ch2": "Kunden in Indien erreichen ein Büro meist per Telefon oder WhatsApp, nicht über E-Mail-Formulare.",
+   "so_t": "Jedes Projekt richtig präsentiert",
+   "so0": "13 Projekt-Fallstudien mit den eigenen Renderings des Büros, Zusammenfassung und Umfang, filterbar nach Typ, vom Wohnhaus bis zum Krankenhaus.",
+   "so1": "Ein Build-Schritt erzeugt aus jedem Foto responsive WebP-Größen, sodass Handys kleine Bilder laden und große Bildschirme scharfe bekommen.",
+   "so2": "WhatsApp, Telefon und beide Büros sind auf jeder Seite einen Tipp entfernt, und die alten Seitenadressen leiten auf die neuen weiter.",
+   "f0t": "Projekt-Fallstudien",
+   "f0d": "13 Projekte mit Zusammenfassung, Kategorie, Umfang und Bildserie, dazu am Ende jeweils eine Vollbild-Karte zum „nächsten Projekt“.",
+   "f1t": "Vollbild-Ansicht",
+   "f1d": "Renderings öffnen im Vollbild mit Zoom, Verschieben und Tastatursteuerung, und jedes Foto oder ein ganzes Projekt lässt sich herunterladen.",
+   "f2t": "Mit einem Tippen zum Büro",
+   "f2d": "WhatsApp mit vorformulierter Nachricht, Telefon, E-Mail und Kartenlinks zu beiden Büros.",
+   "g0": "Alle 13 Projekte, filterbar nach Typ",
+   "g1": "Jedes Projekt öffnet eine eigene Fallstudie",
+   "g2": "Eine Vollbild-Ansicht mit Downloads für jedes Rendering",
+   "ph_h": "Für das Smartphone gebaut",
+   "ph_p": "Auf kleinen Bildschirmen wird die Navigation zu einem Pillen-Menü, und aktuelle Projekte werden zu einer wischbaren Leiste unter der Überschrift.",
+   "pt0": "Wischbare Leiste aktueller Projekte",
+   "pt1": "Leistungen als Tags unter der Überschrift",
+   "pt2": "Menü im Logo-Element zusammengefasst",
+   "t0k": "Frontend",
+   "t0v": "Statische Astro-Website mit Tailwind CSS und TypeScript, mit Animationen, die reduzierte Bewegung respektieren.",
+   "t1k": "Bilder",
+   "t1v": "Ein sharp-Build-Skript erzeugt WebP-Varianten von 480 bis 2400 px, und fflate packt die Fotos jedes Projekts zu einem Download.",
+   "t2k": "SEO",
+   "t2v": "Eigene Titel und Beschreibungen, Open-Graph-Tags, strukturierte LocalBusiness-Daten, eine Sitemap und Weiterleitungen von den alten URLs.",
+   "t3k": "Hosting",
+   "t3v": "Auf Cloudflare bereitgestellt und live unter adasharchitects.com.",
+   "learned": "Die meiste Arbeit war Inhalt, nicht Code. Die Renderings des Büros in 13 klare Fallstudien zu ordnen, hat der Website mehr gebracht als jede Animation, und Statistiken, die das Büro nicht belegen konnte, habe ich weggelassen, statt eine Zahlenleiste zu erfinden."
+  }
+ },
+ {
   "slug": "eden-smart-terrarium",
   "title": "EDEN Smart Terrarium",
   "label": "IoT · Group project",

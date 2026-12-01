@@ -27,7 +27,8 @@
   "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
   "https://huggingface.co/blog/training-swarms",
   "https://huggingface.co/blog/video-trainium3",
-  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "https://huggingface.co/blog/allenai/olmicro"
  ],
  "photos": [
   2612056,
@@ -48,6 +49,7 @@
   2420845,
   623167,
   3524352,
-  4223911
+  4223911,
+  2030265
  ]
 }

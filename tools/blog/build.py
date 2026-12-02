@@ -33,7 +33,7 @@ UI_DE = {
     'bl_featured': 'Empfohlen', 'bl_recent': 'Neueste Beiträge', 'bl_rss': 'RSS-Feed', 'bl_all': '← Alle Beiträge',
     'bl_contents': 'Inhalt', 'bl_more': 'Weiterlesen', 'bl_lang': 'Dieser Beitrag ist auf Englisch verfasst.',
     'bl_bio': 'Data-Science- und Full-Stack-Entwickler in Saarbrücken. Ich schreibe darüber, was in KI und Daten passiert, mit Links zu den Quellen.',
-    'bl_about': 'Mehr über mich', 'bl_alltopics': 'Alle', 'bl_sortby': 'Sortieren', 'bl_newest': 'Neueste', 'bl_oldest': 'Älteste', 'bl_none': 'Keine Beiträge gefunden.', 'bl_showmore': 'Mehr anzeigen', 'bl_photo': 'Foto', 'bl_min': 'Min. Lesezeit',
+    'bl_about': 'Mehr über mich', 'bl_alltopics': 'Alle', 'bl_sortby': 'Sortieren', 'bl_newest': 'Neueste', 'bl_oldest': 'Älteste', 'bl_none': 'Keine Beiträge gefunden.', 'bl_photo': 'Foto', 'bl_min': 'Min. Lesezeit',
 }
 
 
@@ -245,7 +245,7 @@ def index_page(posts):
     </div>
     <p class="bl-empty" id="blEmpty" hidden data-i18n="bl_none">No posts match that search.</p>
     <div class="bl-grid" id="blGrid">{''.join(card(p, p in slides) for p in posts)}</div>
-    <div class="bl-more-wrap"><button type="button" class="bl-more-btn" id="blMore" hidden data-i18n="bl_showmore">Show more</button></div>
+    <div class="bl-more-wrap" id="blMore" hidden aria-hidden="true"><span class="bl-loader"></span></div>
   </section>
 
 {cs.contact()}

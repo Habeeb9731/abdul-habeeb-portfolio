@@ -90,14 +90,23 @@
     let tag = '', shown = PAGE, query = '';
     const terms = () => query.toLowerCase().split(/\s+/).filter(Boolean);
     const found = () => { const t = terms(); return all.filter(c => t.every(w => text.get(c).includes(w))); };
-    const render = () => {
+    let total = 0;
+    const render = (from = Infinity) => {
       // Featured posts already sit in the carousel, so they only join the grid when filtering or searching.
       const browsing = !tag && !query;
       const match = found().filter(c => (!tag || c.dataset.tag === tag) && !(browsing && c.dataset.hero));
+      total = match.length;
       all.forEach(c => { c.hidden = true; });
-      match.slice(0, shown).forEach(c => { c.hidden = false; c.classList.remove('is-wait'); c.classList.add('is-in'); });
-      more.hidden = match.length <= shown;
-      empty.hidden = match.length > 0;
+      match.slice(0, shown).forEach((c, i) => {
+        c.hidden = false;
+        // cards added by scrolling fade up in a short stagger; everything else just shows
+        if (i >= from && !reduce) { c.classList.replace('is-in', 'is-wait') || c.classList.add('is-wait'); c.style.setProperty('--d', ((i - from) % 3) * 90 + 'ms'); }
+        else { c.classList.remove('is-wait'); c.classList.add('is-in'); }
+      });
+      if (from !== Infinity && !reduce) requestAnimationFrame(() => requestAnimationFrame(() =>
+        match.slice(from, shown).forEach(c => c.classList.replace('is-wait', 'is-in'))));
+      more.hidden = total <= shown;
+      empty.hidden = total > 0;
     };
     const toGrid = () => { results.hidden = true; document.getElementById('posts').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); };
     const showResults = () => {
@@ -139,7 +148,15 @@
       all.sort((a, b) => (sort.value === 'old' ? 1 : -1) * a.dataset.date.localeCompare(b.dataset.date));
       all.forEach(c => grid.append(c)); shown = PAGE; render();
     });
-    more.addEventListener('click', () => { shown += PAGE; render(); });
+    // Infinite scroll: the next page loads when the bottom of the grid comes within reach,
+    // and keeps loading while it is still in reach (tall screens, fast scrolling).
+    const AHEAD = 600;
+    const loadMore = () => {
+      if (more.hidden || shown >= total) return;
+      const from = shown; shown += PAGE; render(from);
+      requestAnimationFrame(() => { if (!more.hidden && more.getBoundingClientRect().top < innerHeight + AHEAD) loadMore(); });
+    };
+    new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) loadMore(); }, { rootMargin: `0px 0px ${AHEAD}px 0px` }).observe(more);
     render();
   }
 

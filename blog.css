@@ -52,23 +52,26 @@ section.bl-list{padding:clamp(56px,7vw,96px) clamp(10px,4vw,58px) clamp(48px,6vw
 .bl-list-head p{margin:10px 0 0;color:var(--muted);font-size:clamp(.92rem,1.1vw,1rem)}
 .bl-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:clamp(22px,2.6vw,32px)}
 .bl-tools .bl-filters{margin:0}
-.bl-sort{display:inline-flex;align-items:center;gap:9px;color:var(--muted);font-size:.82rem}
-.bl-sort select{padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:400 .82rem var(--sans);cursor:pointer}
+.bl-sort{position:relative;display:inline-flex;align-items:center;gap:9px;color:var(--muted);font-size:.82rem;line-height:1}
+/* the native arrow sits flush against the edge on macOS; draw our own, centred in the right padding */
+.bl-sort select{appearance:none;-webkit-appearance:none;margin:0;padding:7px 32px 7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:400 .82rem/1.2 var(--sans);cursor:pointer}
+.bl-sort::after{content:"";position:absolute;right:14px;top:50%;width:6px;height:6px;margin-top:-5px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(45deg);pointer-events:none}
 .bl-sort select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .bl-empty{margin:24px 0;color:var(--muted)}
 .bl-empty[hidden]{display:none}
 .bl-list-head a{color:var(--muted);font-size:.84rem;text-underline-offset:3px;white-space:nowrap}
 .bl-list-head a:hover{color:var(--ink)}
 .bl-filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:clamp(20px,2.5vw,30px)}
-.bl-filters button{padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:400 .82rem var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.bl-filters button{padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:400 .82rem/1.2 var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .bl-filters button:hover{border-color:var(--ink);color:var(--ink)}
 .bl-filters button.is-on{border-color:var(--ink);background:var(--ink);color:var(--paper)}
-.bl-filters button:focus-visible,.bl-more-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bl-filters button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .bl-card[hidden]{display:none}
 .bl-more-wrap{display:flex;justify-content:center;margin-top:clamp(32px,4vw,48px)}
-.bl-more-btn{padding:11px 22px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);font:400 .86rem var(--sans);cursor:pointer;transition:transform .2s}
-.bl-more-btn:hover{transform:translateY(-1px)}
-.bl-more-btn[hidden]{display:none}
+.bl-more-wrap[hidden]{display:none}
+.bl-loader{width:26px;height:26px;border:2.5px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:bl-spin .8s linear infinite}
+@keyframes bl-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.bl-loader{animation-duration:2.4s}}
 .bl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px) clamp(14px,2vw,24px)}
 .bl-grid.is-two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bl-card{display:block;color:var(--ink);text-decoration:none}

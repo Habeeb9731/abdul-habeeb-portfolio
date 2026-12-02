@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DR Tulu 2 trains a 4B research agent offline, and the team reports it matches live-web training — Abdul Habeeb</title>
+  <meta name="description" content="Ai2&#x27;s team says a 4B open deep research agent beats other open agents on 9 of 10 benchmarks. Its training runs against local simulated search instead of paid web APIs." />
+  <link rel="canonical" href="https://abdulhabeeb.com/blog/dr-tulu-2-trains-4b-research/" />
+  <link rel="alternate" type="application/rss+xml" title="Abdul Habeeb's blog" href="/blog/feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="DR Tulu 2 trains a 4B research agent offline, and the team reports it matches live-web training — Abdul Habeeb" />
+  <meta property="og:description" content="Ai2&#x27;s team says a 4B open deep research agent beats other open agents on 9 of 10 benchmarks. Its training runs against local simulated search instead of paid web APIs." />
+  <meta property="og:url" content="https://abdulhabeeb.com/blog/dr-tulu-2-trains-4b-research/" />
+  <meta property="og:image" content="https://abdulhabeeb.com/public/resources/blog/og/dr-tulu-2-trains-4b-research.jpg?v=1" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "DR Tulu 2 trains a 4B research agent offline, and the team reports it matches live-web training", "description": "Ai2's team says a 4B open deep research agent beats other open agents on 9 of 10 benchmarks. Its training runs against local simulated search instead of paid web APIs.", "url": "https://abdulhabeeb.com/blog/dr-tulu-2-trains-4b-research/", "mainEntityOfPage": "https://abdulhabeeb.com/blog/dr-tulu-2-trains-4b-research/", "image": ["https://abdulhabeeb.com/public/resources/blog/og/dr-tulu-2-trains-4b-research.jpg?v=1", "https://abdulhabeeb.com/public/resources/blog/dr-tulu-2-trains-4b-research.jpg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "en", "author": {"@type": "Person", "@id": "https://abdulhabeeb.com/#person", "name": "Abdul Habeeb", "url": "https://abdulhabeeb.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://abdulhabeeb.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://abdulhabeeb.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "DR Tulu 2 trains a 4B research agent offline, and the team reports it matches live-web training", "item": "https://abdulhabeeb.com/blog/dr-tulu-2-trains-4b-research/"}]}]}</script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=20261127-anime-ask" />
+  <link rel="stylesheet" href="/blog.css?v=20261116a" />
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark-pre')}catch(e){}</script>
+</head>
+<body>
+<div class="bl-progress" aria-hidden="true"><i></i><b>0%</b></div>
+<main class="page bl-page bl-post">
+  <header class="topbar">
+      <nav aria-label="Main"><a class="nav-icon" href="/#profile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span class="nav-tip" data-i18n="home">Home</span></a><a class="nav-icon" href="/#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="2"/><path d="M8 20h8M12 17v3"/></svg><span class="nav-tip" data-i18n="projects">Projects</span></a><a class="nav-icon" href="/#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3.5 13h17"/></svg><span class="nav-tip" data-i18n="experience">Experience</span></a><a class="nav-icon" href="/#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 6 7.5-6"/></svg><span class="nav-tip" data-i18n="contact">Contact</span></a><a class="nav-icon" href="/public/resources/Abdul_Habeeb_Resume.pdf#view=FitH" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-10z"/><path d="M14 3.5v5h5M9 13h6M9 16.5h4"/></svg><span class="nav-tip" data-i18n="resumeShort">Resume</span></a><a class="nav-icon is-active" href="/blog/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.2L15.8 5a2.1 2.1 0 0 1 3 3L8.2 18.8 4 20Z"/><path d="M13.8 7l3 3M12.5 20H20"/></svg><span class="nav-tip" data-i18n="blog">Blog</span></a><i class="nav-divider"></i><button class="language-toggle" type="button" aria-label="Switch language">DE</button><button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"><span>☾</span></button></nav>
+  </header>
+  <section class="bl-post-hero" id="top">
+    <img class="bl-post-bg" src="/public/resources/blog/dr-tulu-2-trains-4b-research.jpg" alt="Dark green double doors framed by stacks of old, weathered books covering the walls" style="object-position:center" />
+    <a class="bl-back" href="/blog/" data-i18n="bl_all">← All posts</a>
+    <span class="label">Agents</span>
+    <h1>DR Tulu 2 trains a 4B research agent offline, and the team reports it matches live-web training</h1>
+    <p>Ai2&#x27;s team says a 4B open deep research agent beats other open agents on 9 of 10 benchmarks. Its training runs against local simulated search instead of paid web APIs.</p>
+    <span class="bl-meta"><img src="/public/resources/heroimage.jpg" alt="" /><span>Abdul Habeeb</span><i aria-hidden="true">·</i><span>2 December 2026</span><i aria-hidden="true">·</i><span>3 <span data-i18n="bl_min">min read</span></span></span>
+    <a class="bl-credit" href="https://pixabay.com/photos/books-shelves-door-entrance-1655783/" target="_blank" rel="noopener"><span data-i18n="bl_photo">Photo</span>: Pixabay</a>
+  </section>
+
+  <div class="bl-body">
+    <nav class="bl-toc" aria-label="Contents"><span data-i18n="bl_contents">Contents</span><a href="#whats-new">What's new</a><a href="#why-simulate-search">Why simulate search</a><a href="#does-simulation-transfer">Does simulation transfer?</a><a href="#limits-and-caveats">Limits and caveats</a><a href="#my-read">My read</a></nav>
+    <article class="bl-article">
+      <p class="bl-lang" data-i18n="bl_lang">This post is written in English.</p>
+<p>Deep research agents search, read and synthesize sources over many rounds. The team behind <a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">DR Tulu 2</a> says the limiting factor in training them is often the commercial search APIs, not compute.</p>
+<h2 id="whats-new">What's new</h2>
+<p>DR Tulu 2 is a model with 4B parameters, trained without distillation. The team says it sets a new state of the art among open deep research agents on 9 of 10 challenging benchmarks.</p>
+<p>The release also includes DR-Anything, a framework that builds simulated training environments from a document collection and a small set of seed questions. The team is releasing the model weights, methodology, training infrastructure and simulated environments. The post calls this the second of four releases in its Beyond the Model event.</p>
+<h2 id="why-simulate-search">Why simulate search</h2>
+<p>The team describes training costs as high. A single training run can generate roughly 10 million search queries. For the original DR Tulu, search API fees came to around $5,000 per run.</p>
+<p>In the team's experiments, search API cost was $17.52 in simulation, compared with $4,548 on the live web. Rollouts waited an average of 0.8 seconds on search in simulation, against 186 seconds on the live web.</p>
+<p>DR-Anything builds a local search environment with training questions, grading criteria and a BM25 retriever. The team says BM25 is deliberately weaker, and that training on it encourages stronger information-seeking from the agent. The model was trained with a 128,000-token context window and up to 150 tool calls per attempt. The post says earlier open agents used 16,000 to 64,000 tokens, and in some cases as few as 10 tool calls.</p>
+<h2 id="does-simulation-transfer">Does simulation transfer?</h2>
+<p>The team reports no observed sim-to-real gap. Averaged across BrowseComp, FinSearchComp and FrontierScience-Research after 200 training updates, agents trained in simulation scored 38.2 on the live web. Agents trained on the live web scored 35.4. Simulation-trained agents scored higher on each of the three individually.</p>
+<p>The team also reports that training on a mix of retrieved web pages worked better on BrowseComp than training on Wikipedia or supporting documents alone. On multi-stage training, average performance on the ten benchmarks rose from 30.8 for the starting model to 49.3 after the Finance stage.</p>
+<h2 id="limits-and-caveats">Limits and caveats</h2>
+<p>The headline comparison is against other open agents. The post says DR Tulu 2 leads on nine of ten benchmarks. The exception is BrowseComp-Plus, where Tongyi DeepResearch with a separate summarizer leads by half a point (53.6 against 53.1). That Tongyi setup uses a 30-billion-parameter summarizer, which DR Tulu 2 does not need.</p>
+<p>The post also says the model comes within 0.9 points of Qwen3.5-397B-A17B, a model with nearly 100 times as many total parameters. Several results are averages over benchmarks chosen by the team, and the live-web numbers exclude Hugging Face because it hosts some of the benchmarks. The sim-to-real result is shown on three benchmarks. These are the team's own measurements, and the post does not mention independent evaluation.</p>
+<h2 id="my-read">My read</h2>
+<p>The cost numbers are the most useful part. If a training run costs thousands of dollars in search fees, only a few groups can run it. Offline search changes that, and owning the environment lets researchers test how the environment itself shapes the agent.</p>
+<p>The benchmark claims need more evidence before I'd lean on them. The transfer result rests on three benchmarks, and the leaderboard wins depend on which open agents were picked for comparison. If you have a specialized document collection, DR-Anything is worth trying. Measure transfer on your own tasks before assuming the simulated gains carry over.</p>
+      <aside class="bl-author"><img src="/public/resources/heroimage.jpg" alt="" /><div><strong>Abdul Habeeb</strong><p data-i18n="bl_bio">Data science and full-stack developer in Saarbrücken. I write about what's happening in AI and data, with links to the sources.</p><a href="/#profile" data-i18n="bl_about">More about me</a></div></aside>
+    </article>
+  </div>
+
+  <section class="bl-list bl-more">
+    <div class="bl-list-head"><h2 data-i18n="bl_more">Keep reading</h2><a href="/blog/" data-i18n="bl_all">← All posts</a></div>
+    <div class="bl-grid is-two"><a class="bl-card bl-reveal" data-tag="Agents" data-date="2026-11-27" href="/blog/four-small-agents-learned-share-facts/"><span class="bl-card-img"><img src="/public/resources/blog/four-small-agents-learned-share-facts.jpg" alt="Earth at night viewed from space, with city lights glowing below and a web of glowing connection lines arcing across the horizon" style="object-position:center" loading="lazy" decoding="async" /><span class="label">Agents</span></span><h3>Four small agents learned to share facts, but the test doesn&#x27;t yet show teamwork beats a single agent</h3><p>Hugging Face&#x27;s first swarm post trains four agents on a shared small model to pool private numbers. The training gains are clear, but the budget comparison is only an estimate.</p><span class="bl-meta"><span>27 November 2026</span><i aria-hidden="true">·</i><span>3 <span data-i18n="bl_min">min read</span></span></span></a><a class="bl-card bl-reveal" data-tag="Agents" data-date="2026-11-04" href="/blog/agent-skills-foundation/"><span class="bl-card-img"><img src="/public/resources/blog/agent-skills-foundation.jpg" alt="A small white humanoid robot with large round eyes" style="object-position:center 30%" loading="lazy" decoding="async" /><span class="label">Agents</span></span><h3>Agent Skills moves to a neutral home, joining MCP at the Linux Foundation</h3><p>Anthropic donated the Agent Skills standard to the Agentic AI Foundation. With 70 platforms on board, governance matters more than the format.</p><span class="bl-meta"><span>4 November 2026</span><i aria-hidden="true">·</i><span>2 <span data-i18n="bl_min">min read</span></span></span></a></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-copy">
+      <span class="label" data-i18n="connectLabel">Let’s connect</span>
+      <h2 data-i18n="connectTitle">Have an idea<br /><em>worth exploring?</em></h2>
+      <div class="contact-actions"><span class="contact-email"><a class="button" href="mailto:abdulhabeeb9731@gmail.com">abdulhabeeb9731@gmail.com <span>↗</span></a><button class="button copy-email" type="button" data-copy="abdulhabeeb9731@gmail.com" aria-label="Copy email address"><span><svg class="ic-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/><path d="M15.5 8.5V6.7a2.2 2.2 0 0 0-2.2-2.2H6.7a2.2 2.2 0 0 0-2.2 2.2v6.6a2.2 2.2 0 0 0 2.2 2.2h1.8"/></svg><svg class="ic-done" viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 12.5 4 4 9-9.5"/></svg></span><em class="copy-tip" role="status" aria-live="polite"></em></button></span><span class="contact-email"><a class="button" href="mailto:hello@abdulhabeeb.com">hello@abdulhabeeb.com <span>↗</span></a><button class="button copy-email" type="button" data-copy="hello@abdulhabeeb.com" aria-label="Copy email address"><span><svg class="ic-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/><path d="M15.5 8.5V6.7a2.2 2.2 0 0 0-2.2-2.2H6.7a2.2 2.2 0 0 0-2.2 2.2v6.6a2.2 2.2 0 0 0 2.2 2.2h1.8"/></svg><svg class="ic-done" viewBox="0 0 24 24" aria-hidden="true"><path d="m5.5 12.5 4 4 9-9.5"/></svg></span><em class="copy-tip" role="status" aria-live="polite"></em></button></span><a class="button is-ghost" href="https://linkedin.com/in/abdulhabeeb9731" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div>
+    </div>
+    <footer>
+      <div class="footer-line"><span>© 2026 Abdul Habeeb</span><i></i><span>Saarbrücken, Germany</span></div>
+      <div class="footer-links"><a href="/" data-i18n="home">Home</a><a href="/#projects" data-i18n="projects">Projects</a><a href="/#experience" data-i18n="experience">Experience</a><a href="/#workshops" data-i18n="workshops">Workshops</a><a href="/#education" data-i18n="education">Education</a><a href="/#awards" data-i18n="awards">Awards</a><a href="/#volunteering" data-i18n="volunteering">Volunteering</a><a href="/blog/" data-i18n="blog">Blog</a><a href="#top" data-i18n="backTop">Back to top ↑</a></div>
+      <p class="footer-wordmark" aria-hidden="true">Habeeb</p>
+    </footer>
+  </section>
+</main>
+<script>
+const PAGE_DE={"home": "Start", "projects": "Projekte", "experience": "Erfahrung", "blog": "Blog", "contact": "Kontakt", "resumeShort": "Lebenslauf", "connectLabel": "Kontakt aufnehmen", "connectTitle": "Eine Idee,<br /><em>die wir erkunden sollten?<\/em>", "workshops": "Workshops", "education": "Ausbildung", "awards": "Auszeichnungen", "volunteering": "Ehrenamt", "backTop": "Nach oben ↑", "bl_label": "Blog", "bl_title": "Was gerade in KI und Daten passiert.", "bl_sub": "Die Nachrichten, die deine Zeit wert sind, an der Quelle geprüft und mit allen Einschränkungen.", "bl_featured": "Empfohlen", "bl_recent": "Neueste Beiträge", "bl_rss": "RSS-Feed", "bl_all": "← Alle Beiträge", "bl_contents": "Inhalt", "bl_more": "Weiterlesen", "bl_lang": "Dieser Beitrag ist auf Englisch verfasst.", "bl_bio": "Data-Science- und Full-Stack-Entwickler in Saarbrücken. Ich schreibe darüber, was in KI und Daten passiert, mit Links zu den Quellen.", "bl_about": "Mehr über mich", "bl_alltopics": "Alle", "bl_sortby": "Sortieren", "bl_newest": "Neueste", "bl_oldest": "Älteste", "bl_none": "Keine Beiträge gefunden.", "bl_showmore": "Mehr anzeigen", "bl_photo": "Foto", "bl_min": "Min. Lesezeit", "bl_tag_security": "Sicherheit", "bl_tag_models": "Modelle", "bl_tag_research": "Forschung", "bl_tag_industry": "Branche", "bl_tag_agents": "Agenten", "bl_tag_data-tools": "Datentools", "bl_tag_regulation": "Regulierung"};
+const langBtn=document.querySelector('.language-toggle');const origText={};
+document.querySelectorAll('[data-i18n]').forEach(el=>{origText[el.dataset.i18n]=el.innerHTML});
+let lang='en';try{lang=localStorage.getItem('site-language')||((navigator.language||'en').toLowerCase().startsWith('de')?'de':'en')}catch(e){}
+function applyLang(next){lang=next;try{localStorage.setItem('site-language',lang)}catch(e){};document.documentElement.lang=lang;
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;el.innerHTML=lang==='de'&&PAGE_DE[k]?PAGE_DE[k]:origText[k]});
+ if(langBtn){langBtn.textContent=lang==='de'?'EN':'DE';langBtn.setAttribute('aria-label',lang==='de'?'Switch to English':'Auf Deutsch wechseln')}}
+applyLang(lang);window.addEventListener('pageshow',()=>{let s=null;try{s=localStorage.getItem('site-language')}catch(e){};if(s&&s!==lang)applyLang(s)});if(langBtn)langBtn.addEventListener('click',()=>applyLang(lang==='de'?'en':'de'));
+</script>
+<script>
+const themeToggle=document.querySelector('.theme-toggle');
+const applyTheme=dark=>{document.body.classList.toggle('dark',dark);document.documentElement.classList.remove('dark-pre');try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){};themeToggle.setAttribute('aria-pressed',String(dark));themeToggle.innerHTML=dark?'<span>☀</span>':'<span>☾</span>'};
+let initialDark=false;try{initialDark=localStorage.getItem('theme')==='dark'}catch(e){}
+applyTheme(initialDark);
+themeToggle.addEventListener('click',()=>applyTheme(!document.body.classList.contains('dark')));
+window.addEventListener('pageshow',()=>{let t=null;try{t=localStorage.getItem('theme')}catch(e){};if(t&&(t==='dark')!==document.body.classList.contains('dark'))applyTheme(t==='dark')});
+</script>
+<script src="/public/vendor/lenis.min.js?v=1.1.20" defer></script>
+<script src="/smooth-scroll.js?v=20261101b" defer></script>
+<script src="/section-reveal.js?v=20261101e" defer></script>
+<script src="/footer-fun.js?v=20261101b" defer></script>
+<script src="/copy-email.js?v=20261101a" defer></script>
+<script src="/blog.js?v=20261116a" defer></script>
+</body>
+</html>

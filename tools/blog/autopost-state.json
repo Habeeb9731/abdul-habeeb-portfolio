@@ -29,7 +29,10 @@
   "https://huggingface.co/blog/video-trainium3",
   "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
   "https://huggingface.co/blog/allenai/olmicro",
-  "https://huggingface.co/blog/allenai/dr-tulu2"
+  "https://huggingface.co/blog/allenai/dr-tulu2",
+  "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
  ],
  "photos": [
   2612056,
@@ -52,6 +55,7 @@
   3524352,
   4223911,
   2030265,
-  1655783
+  1655783,
+  4394633
  ]
 }

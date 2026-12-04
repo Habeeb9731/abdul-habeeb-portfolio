@@ -32,7 +32,8 @@
   "https://huggingface.co/blog/allenai/dr-tulu2",
   "https://openai.com/index/joint-statement-post-quantum-cryptography",
   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "https://huggingface.co/blog/qwen4"
  ],
  "photos": [
   2612056,
@@ -56,6 +57,7 @@
   4223911,
   2030265,
   1655783,
-  4394633
+  4394633,
+  10349715
  ]
 }

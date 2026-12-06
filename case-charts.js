@@ -242,80 +242,6 @@ function apexStints(fig, D) {
   table(fig, [t('driver'), t('stint'), t('compound'), t('lap'), t('laps')], rows);
 }
 
-/* ================= ADA — quality meters + issue severity ================= */
-function adaQuality(fig, D) {
-  const plot = fig.querySelector('.cs-chart-plot'); plot.replaceChildren(); fig.querySelector('.cs-chart-ctl').replaceChildren();
-  const top = div('cs-quality', plot);
-  const hero = div('cs-hero-fig', top);
-  const num = div('cs-hero-num', hero, fmt(D.score)); div('cs-hero-cap', hero, `${t('quality')} / 100`);
-  if (fig.classList.contains('cs-anim-wait') || fig.classList.contains('cs-anim-in')) countUp(fig, num, D.score);
-  const meters = div('cs-meters', top);
-  const tip = tooltip(plot);
-  D.dims.forEach(([k, v]) => {
-    const r = div('cs-meter', meters); r.tabIndex = 0;
-    const head = div('cs-meter-h', r); div('', head, t(k)); div('cs-meter-v', head, fmt(v));
-    const track = div('cs-meter-track', r); const fill = div('cs-meter-fill', track);
-    fill.style.setProperty('--w', v + '%'); fill.dataset.level = v < 60 ? 'serious' : v < 90 ? 'warning' : 'ok';
-    A(fill, 'a-scalex', 250 + meters.children.length * 110);
-  });
-  const sev = div('cs-sevbar-wrap', plot);
-  const total = D.issues.reduce((a, s) => a + s.count, 0);
-  const cap = div('cs-sev-cap', sev); const strong = document.createElement('strong'); strong.textContent = fmt(total); cap.appendChild(strong); cap.appendChild(document.createTextNode(' ' + t('issues')));
-  const bar = div('cs-sevbar', sev);
-  const sc = { high: css('--status-critical'), med: css('--status-serious'), low: css('--status-warning') };
-  D.issues.forEach(s => {
-    const b = div('cs-sevblock', bar); b.tabIndex = 0; b.style.flexGrow = s.count; b.style.background = sc[s.level];
-    b.dataset.level = s.level; b.textContent = fmt(s.count);
-    A(b, 'a-pop', 750 + bar.children.length * 120);
-    const show = () => { const pr = plot.getBoundingClientRect(), br = b.getBoundingClientRect();
-      tip.show([{ color: sc[s.level], box: true, value: `${fmt(s.count)} ${t('issues')}`, label: t(s.level) }, ...s.types.map(ty => ({ value: '', label: ty }))], `${t('severity')}: ${t(s.level)}`, br.left - pr.left + br.width / 2, br.top - pr.top); };
-    b.addEventListener('pointerenter', show); b.addEventListener('focus', show);
-    b.addEventListener('pointerleave', () => tip.hide()); b.addEventListener('blur', () => tip.hide());
-  });
-  legend(sev, D.issues.map(s => ({ label: t(s.level), color: sc[s.level] })));
-  table(fig, [t('dimension'), t('score')], [[t('quality'), D.score], ...D.dims.map(([k, v]) => [t(k), v]), ...D.issues.map(s => [`${t(s.level)} — ${t('types')}`, `${s.count}: ${s.types.join(', ')}`])]);
-}
-
-/* ================= ADA — category labels before/after (columns) ================= */
-const adaSegState = { mode: 'raw' };
-function adaSegments(fig, D) {
-  const ctl = fig.querySelector('.cs-chart-ctl'), plot = fig.querySelector('.cs-chart-plot');
-  ctl.replaceChildren();
-  const c1 = css('--c1'), c2 = css('--c2');
-  const draw = () => {
-    ctl.replaceChildren();
-    toggle(ctl, [['raw', t('raw')], ['clean', t('clean')]], adaSegState.mode, v => { adaSegState.mode = v; draw(); });
-    legend(ctl, [{ label: t('canonical'), color: c1 }, { label: t('variant'), color: c2 }]);
-    let cols = plot.querySelector('.cs-cols');
-    if (!cols) {
-      cols = div('cs-cols', plot);
-      D.raw.forEach(([label, v, canon]) => {
-        const c = div('cs-col', cols); c.dataset.label = label; c.tabIndex = 0;
-        const bar = A(div('cs-col-bar', c), 'a-growy', cols.children.length * 90); div('cs-col-val', bar);
-        div('cs-col-lab', c, label);
-      });
-    }
-    const max = Math.max(...D.raw.map(r => r[1]), ...Object.values(D.clean));
-    const tip = plot._tip || (plot._tip = tooltip(plot));
-    cols.querySelectorAll('.cs-col').forEach(c => {
-      const [label, v, canon] = D.raw.find(r => r[0] === c.dataset.label);
-      const isVariant = canon !== label;
-      const shown = adaSegState.mode === 'raw' ? v : (isVariant ? 0 : D.clean[label]);
-      c.classList.toggle('is-gone', shown === 0);
-      const bar = c.querySelector('.cs-col-bar');
-      bar.style.setProperty('--h', (shown / max * 100) + '%');
-      bar.style.background = isVariant ? c2 : c1;
-      bar.querySelector('.cs-col-val').textContent = shown ? fmt(shown) : '';
-      c.onpointerenter = c.onfocus = () => { if (!shown) return; const pr = plot.getBoundingClientRect(), br = bar.getBoundingClientRect();
-        tip.show([{ color: isVariant ? c2 : c1, box: true, value: `${fmt(shown)} ${t('rows')}`, label: isVariant ? `${t('variant')} → ${canon}` : t('canonical') }], `${t('segment')} = “${label}”`, br.left - pr.left + br.width / 2, br.top - pr.top); };
-      c.onpointerleave = c.onblur = () => tip.hide();
-    });
-    const rows = adaSegState.mode === 'raw' ? D.raw.map(([l, v]) => [l, v]) : Object.entries(D.clean);
-    table(fig, [t('segment'), t('rows')], rows);
-  };
-  draw();
-}
-
 /* ================= EDEN — hysteresis simulation (line + pump strip) ================= */
 function edenSim(mode) {
   // Deterministic: same seed for both modes so the comparison is fair. One tick = 1 minute.
@@ -660,7 +586,7 @@ function countUp(fig, node, target, dur = 1300, ticks) {
   fig.addEventListener('cs-animate', run, { once: true });
 }
 
-const RENDER = { 'apex-points': apexPoints, 'apex-stints': apexStints, 'ada-quality': adaQuality, 'ada-segments': adaSegments, 'eden-hysteresis': edenHysteresis, 'eden-controls': edenControls, 'depower-cutoff': depowerCutoff, 'depower-hours': depowerHours, 'depower-months': depowerMonths, 'depower-regimes': depowerRegimes, 'anime-models': animeModels, 'anime-history': animeHistory, 'anime-cold': animeCold };
+const RENDER = { 'apex-points': apexPoints, 'apex-stints': apexStints, 'eden-hysteresis': edenHysteresis, 'eden-controls': edenControls, 'depower-cutoff': depowerCutoff, 'depower-hours': depowerHours, 'depower-months': depowerMonths, 'depower-regimes': depowerRegimes, 'anime-models': animeModels, 'anime-history': animeHistory, 'anime-cold': animeCold };
 const figs = [...document.querySelectorAll('.cs-chart[data-chart]')];
 // One-time entrance: charts below the fold wait (marks hidden), then animate as they enter view.
 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

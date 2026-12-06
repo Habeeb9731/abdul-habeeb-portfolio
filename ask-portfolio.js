@@ -12,7 +12,7 @@
       // Buttons: 'p:<project id>' opens a case study, 'c:<contact>' a way to reach him.
       chips: [
         ['Python for ML?', 'Has he used Python for machine learning?', 'Yes. In depower he forecasts Germany’s day-ahead electricity prices every day with LightGBM quantile models in Python, and in AnimeRec he built a hybrid recommender (EASE, ALS and sentence embeddings) on 23.2 million MyAnimeList interactions.', ['p:depower', 'p:anime-recommender']],
-        ['React projects?', 'Which of his projects use React?', 'APEX F1 Analytics and the Autonomous Data Analyst are both built with React and TypeScript. He also built client web apps with React as a front-end developer at Zephyr Technologies.', ['p:apex-f1-analytics', 'p:autonomous-data-analyst']],
+        ['React projects?', 'Which of his projects use React?', 'APEX F1 Analytics is built with React and TypeScript. He also built client web apps with React as a front-end developer at Zephyr Technologies.', ['p:apex-f1-analytics']],
         ['His role at FGVT?', 'What does he do at FGVT?', 'He’s been a Research Assistant at the FGVT research group (Forschungsgruppe Verkehrstelematik) at htw saar in Saarbrücken since 2025. He analyses transportation data, cleans and structures datasets for statistics and machine learning, and builds visualizations and reports for research partners.', []],
         ['How to contact him?', 'How can I contact him?', 'Email is the quickest way to reach Habeeb. He’s also on LinkedIn and GitHub, or you can use the contact section on this page.', ['c:email', 'c:linkedin', 'c:github', 'c:contact_section']],
       ],
@@ -29,7 +29,7 @@
       help: 'Wie kann ich helfen?',
       chips: [
         ['Python für ML?', 'Hat er Python für maschinelles Lernen genutzt?', 'Ja. In depower prognostiziert er täglich die deutschen Day-Ahead-Strompreise mit LightGBM-Quantilmodellen in Python, und für AnimeRec hat er einen hybriden Recommender (EASE, ALS und Satz-Embeddings) auf 23,2 Millionen MyAnimeList-Interaktionen gebaut.', ['p:depower', 'p:anime-recommender']],
-        ['React-Projekte?', 'Welche seiner Projekte nutzen React?', 'APEX F1 Analytics und der Autonomous Data Analyst sind beide mit React und TypeScript gebaut. Außerdem hat er als Frontend-Entwickler bei Zephyr Technologies Webanwendungen für Kunden mit React umgesetzt.', ['p:apex-f1-analytics', 'p:autonomous-data-analyst']],
+        ['React-Projekte?', 'Welche seiner Projekte nutzen React?', 'APEX F1 Analytics ist mit React und TypeScript gebaut. Außerdem hat er als Frontend-Entwickler bei Zephyr Technologies Webanwendungen für Kunden mit React umgesetzt.', ['p:apex-f1-analytics']],
         ['Seine Rolle bei FGVT?', 'Was macht er bei FGVT?', 'Seit 2025 ist er wissenschaftlicher Mitarbeiter in der Forschungsgruppe Verkehrstelematik (FGVT) der htw saar in Saarbrücken. Er analysiert Verkehrsdaten, bereitet Datensätze für Statistik und maschinelles Lernen auf und erstellt Visualisierungen und Berichte für Forschungspartner.', []],
         ['Wie erreiche ich ihn?', 'Wie kann ich ihn erreichen?', 'Am schnellsten erreichst du Habeeb per E-Mail. Er ist auch auf LinkedIn und GitHub, oder du nutzt den Kontaktbereich auf dieser Seite.', ['c:email', 'c:linkedin', 'c:github', 'c:contact_section']],
       ],
@@ -42,7 +42,7 @@
     },
   };
   const t = () => TEXT[document.documentElement.lang === 'de' ? 'de' : 'en'];
-  const PROJECT_TITLES = { depower: 'depower', 'anime-recommender': 'AnimeRec', 'apex-f1-analytics': 'APEX F1 Analytics', 'autonomous-data-analyst': 'Autonomous Data Analyst' };
+  const PROJECT_TITLES = { depower: 'depower', 'anime-recommender': 'AnimeRec', 'apex-f1-analytics': 'APEX F1 Analytics' };
   const CONTACT_LINKS = { email: 'mailto:hello@abdulhabeeb.com', linkedin: 'https://www.linkedin.com/in/abdulhabeeb9731/', github: 'https://github.com/Habeeb9731', contact_section: '#contact', resume: '/public/resources/Abdul_Habeeb_Resume.pdf#view=FitH' };
   const contactButton = id => CONTACT_LINKS[id] && { label: t().contactLabels[id], href: CONTACT_LINKS[id] };
   const store = {

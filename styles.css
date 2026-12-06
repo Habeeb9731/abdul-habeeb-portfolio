@@ -105,6 +105,7 @@ html[lang="de"] .hero h1{max-width:21ch;font-size:clamp(2.2rem,4.5vw,4.3rem);tex
 .hero-trust img.is-modern-luxury{height:56px}
 .hero-trust img.is-chick-bites{height:48px}
 .hero-trust img.is-adash{height:34px}
+.hero-trust img.is-ruhryouth{height:62px}
 .hero-trust .trust-zephyr{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-size:1.5rem;font-weight:600;letter-spacing:.01em;text-transform:uppercase;white-space:nowrap;opacity:.55;transition:opacity .2s}
 .hero-trust .trust-zephyr:hover{opacity:1}
 .trust-zephyr i{position:relative;width:46px;height:46px;flex:none;overflow:hidden;border-radius:50%}
@@ -369,6 +370,7 @@ footer{container-type:inline-size;margin-top:clamp(80px,11vw,140px);padding:18px
   .hero-trust img.is-modern-luxury{height:40px}
   .hero-trust img.is-chick-bites{height:36px}
   .hero-trust img.is-adash{height:26px}
+  .hero-trust img.is-ruhryouth{height:46px}
   .hero-trust .trust-zephyr{font-size:1.1rem}
   .trust-group{gap:40px;padding-right:40px}
   .case-list article{grid-template-columns:60px 1fr;align-items:start;gap:0 14px;padding:22px 0}

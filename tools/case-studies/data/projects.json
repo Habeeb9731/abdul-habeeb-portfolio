@@ -877,6 +877,166 @@
   }
  },
  {
+  "slug": "ruhryouth",
+  "title": "RuhrYouth",
+  "label": "Web · Youth initiative",
+  "summary": "A bilingual website for a youth initiative from Bottrop that helps young people in the Ruhr find international youth projects and apply.",
+  "hero": "/public/resources/case-studies/ruhryouth-hero.jpg",
+  "thumb": "/public/resources/projects/ruhryouth-site.jpg",
+  "live": "https://ruhryouth.eu/",
+  "meta": [
+   [
+    "Role",
+    "Tech lead"
+   ],
+   [
+    "Timeline",
+    "2026"
+   ],
+   [
+    "Type",
+    "Youth initiative"
+   ],
+   [
+    "Stack",
+    "JavaScript, Supabase, Cloudflare Workers"
+   ]
+  ],
+  "ov_h": "Europe is closer than you think. <span>The site had to make that feel true.</span>",
+  "ov_p": "RuhrYouth is an independent initiative from Bottrop, started by Luca after his own Erasmus+ exchange. It helps young people from the Ruhr find youth exchanges, volunteering and workshops across Europe, and supports them through the application. As the project’s tech lead, I redesigned the site from our first version and rebuilt it into a bilingual app with a checked list of opportunities, an admin area for the team and proper search-engine pages.",
+  "ov_img": [
+   "/public/resources/case-studies/ruhryouth-home.jpg",
+   "The homepage hero: a line from Bottrop to Europe over Riga’s old town."
+  ],
+  "challenge": [
+   "A good idea that was hard to act on",
+   [
+    "Most young people in the region have never heard of these programmes, or think they are not for them.",
+    "Each opportunity has its own dates, ages, costs and rules, and the team needed to publish them without touching code.",
+    "The site is a single-page app, so search engines and link previews saw the same page for every address."
+   ]
+  ],
+  "solution": [
+   "One clear path from curious to applied",
+   [
+    "A calm, photo-led design in German and English that explains the project types, how applying works and what it costs, in plain words.",
+    "Opportunities live in Supabase: the team adds, edits and closes them in an admin area, and visitors filter by country, start date, age and type.",
+    "A Cloudflare Worker gives every page and opportunity its own title, description, preview image and sitemap entry."
+   ]
+  ],
+  "features": [
+   [
+    "grid",
+    "Opportunity finder",
+    "Search and filters for country, start date, age, availability and project type, with a detail page and application for each opportunity."
+   ],
+   [
+    "lock",
+    "Admin area",
+    "A login-protected area where the team manages opportunities, photos, applications, and partner and contact requests, in German or English."
+   ],
+   [
+    "cards",
+    "Youthpass guide",
+    "A page that explains the Youthpass certificate, with a clickable example and the eight competences it records."
+   ]
+  ],
+  "phone": [
+   "/public/resources/case-studies/ruhryouth-mobile.jpg",
+   "Built for the phone",
+   "Most visitors are teenagers on phones, so the hero is centred, the logo sits on top and the navigation becomes an icon bar along the bottom."
+  ],
+  "points": [
+   "Icon navigation within thumb reach",
+   "Language and dark mode in the bar",
+   "Full-height photo hero"
+  ],
+  "gallery": [
+   [
+    "/public/resources/case-studies/ruhryouth-types.jpg",
+    "Project types with duration, ages and group size",
+    false
+   ],
+   [
+    "/public/resources/case-studies/ruhryouth-finder.jpg",
+    "The opportunity finder with search and filters",
+    false
+   ],
+   [
+    "/public/resources/case-studies/ruhryouth-youthpass.jpg",
+    "A guide to the Youthpass certificate",
+    true
+   ]
+  ],
+  "tech": [
+   [
+    "Frontend",
+    "A vanilla JavaScript single-page app with clean URLs, hand-picked German and English copy, light and dark themes and Lenis smooth scrolling."
+   ],
+   [
+    "Data",
+    "Supabase for opportunities, applications and the team’s login, with photos in private storage."
+   ],
+   [
+    "SEO",
+    "A Cloudflare Worker writes per-page titles, Open Graph tags and event data for each opportunity, and builds the sitemap from what is published."
+   ],
+   [
+    "Hosting",
+    "Cloudflare Workers with static assets and strict security headers, live at ruhryouth.eu."
+   ]
+  ],
+  "stack": [
+   "JavaScript",
+   "Supabase",
+   "Cloudflare Workers",
+   "Lenis"
+  ],
+  "learned": "Trust mattered more than reach. The site says what is not settled yet: an empty opportunity list explains that every offer is checked first, and costs are described honestly instead of promising that everything is free.",
+  "de": {
+   "label": "Web · Jugendinitiative",
+   "summary": "Eine zweisprachige Website für eine Jugendinitiative aus Bottrop, die jungen Menschen im Ruhrgebiet hilft, internationale Jugendprojekte zu finden und sich zu bewerben.",
+   "meta0": "Tech Lead",
+   "meta1": "2026",
+   "meta2": "Jugendinitiative",
+   "meta3": "JavaScript, Supabase, Cloudflare Workers",
+   "ov_h": "Europa ist näher, als du denkst. <span>Die Website musste sich auch so anfühlen.</span>",
+   "ov_p": "RuhrYouth ist eine unabhängige Initiative aus Bottrop, gegründet von Luca nach seinem eigenen Erasmus+-Austausch. Sie hilft jungen Menschen aus dem Ruhrgebiet, Jugendbegegnungen, Freiwilligendienste und Workshops in Europa zu finden, und begleitet sie bei der Bewerbung. Als Tech Lead des Projekts habe ich die Website ausgehend von unserer ersten Version neu gestaltet und zu einer zweisprachigen App mit geprüften Angeboten, einem Adminbereich für das Team und eigenen Seiten für Suchmaschinen ausgebaut.",
+   "ov_cap": "Der Hero der Startseite: eine Linie von Bottrop nach Europa über der Altstadt von Riga.",
+   "ch_t": "Eine gute Idee, die schwer umzusetzen war",
+   "ch0": "Die meisten jungen Menschen in der Region haben von diesen Programmen noch nie gehört oder denken, sie seien nichts für sie.",
+   "ch1": "Jedes Angebot hat eigene Termine, Altersgrenzen, Kosten und Regeln, und das Team musste sie ohne Code veröffentlichen können.",
+   "ch2": "Die Website ist eine Single-Page-App, deshalb sahen Suchmaschinen und Linkvorschauen für jede Adresse dieselbe Seite.",
+   "so_t": "Ein klarer Weg von neugierig bis beworben",
+   "so0": "Ein ruhiges, bildgeführtes Design auf Deutsch und Englisch, das Projektarten, den Bewerbungsweg und die Kosten in einfachen Worten erklärt.",
+   "so1": "Die Angebote liegen in Supabase: Das Team legt sie im Adminbereich an, bearbeitet und schließt sie, und Besucher filtern nach Land, Startdatum, Alter und Art.",
+   "so2": "Ein Cloudflare Worker gibt jeder Seite und jedem Angebot einen eigenen Titel, eine Beschreibung, ein Vorschaubild und einen Eintrag in der Sitemap.",
+   "f0t": "Angebotssuche",
+   "f0d": "Suche und Filter nach Land, Startdatum, Alter, Verfügbarkeit und Projektart, mit Detailseite und Bewerbung für jedes Angebot.",
+   "f1t": "Adminbereich",
+   "f1d": "Ein geschützter Bereich, in dem das Team Angebote, Fotos, Bewerbungen sowie Partner- und Kontaktanfragen verwaltet, auf Deutsch oder Englisch.",
+   "f2t": "Youthpass-Erklärung",
+   "f2d": "Eine Seite, die das Youthpass-Zertifikat erklärt, mit anklickbarem Beispiel und den acht Kompetenzen, die es festhält.",
+   "g0": "Projektarten mit Dauer, Alter und Gruppengröße",
+   "g1": "Die Angebotssuche mit Suchfeld und Filtern",
+   "g2": "Eine Erklärung des Youthpass-Zertifikats",
+   "ph_h": "Für das Smartphone gebaut",
+   "ph_p": "Die meisten Besucher sind Jugendliche am Handy, deshalb ist der Hero zentriert, das Logo steht oben und die Navigation wird zu einer Icon-Leiste am unteren Rand.",
+   "pt0": "Icon-Navigation in Daumenreichweite",
+   "pt1": "Sprache und Dunkelmodus in der Leiste",
+   "pt2": "Foto-Hero in voller Höhe",
+   "t0k": "Frontend",
+   "t0v": "Eine Single-Page-App in reinem JavaScript mit sauberen URLs, sorgfältig formulierten deutschen und englischen Texten, hellem und dunklem Design und Lenis-Smooth-Scrolling.",
+   "t1k": "Daten",
+   "t1v": "Supabase für Angebote, Bewerbungen und den Login des Teams, mit Fotos in privatem Speicher.",
+   "t2k": "SEO",
+   "t2v": "Ein Cloudflare Worker schreibt Titel, Open-Graph-Tags und Event-Daten pro Seite und Angebot und erzeugt die Sitemap aus den veröffentlichten Inhalten.",
+   "t3k": "Hosting",
+   "t3v": "Cloudflare Workers mit statischen Assets und strengen Sicherheits-Headern, live unter ruhryouth.eu.",
+   "learned": "Vertrauen war wichtiger als Reichweite. Die Website sagt offen, was noch nicht feststeht: Eine leere Angebotsliste erklärt, dass jedes Angebot zuerst geprüft wird, und die Kosten werden ehrlich beschrieben, statt zu versprechen, dass alles kostenlos ist."
+  }
+ },
+ {
   "slug": "adash-architects",
   "title": "Adash Architects",
   "label": "Web · Architecture",

@@ -841,6 +841,166 @@
   }
  },
  {
+  "slug": "codhex",
+  "title": "Codhex",
+  "label": "Web · Software company",
+  "summary": "The website for Codhex Solutions, a software company I co-founded that builds custom software, ERP and automation for businesses in the UAE, Oman, India and Germany.",
+  "hero": "/public/resources/case-studies/codhex-hero.jpg",
+  "thumb": "/public/resources/projects/codhex-site.jpg",
+  "live": "https://codhexsolution.com/",
+  "meta": [
+   [
+    "Role",
+    "Co-founder &amp; tech lead"
+   ],
+   [
+    "Timeline",
+    "2026"
+   ],
+   [
+    "Type",
+    "Software company"
+   ],
+   [
+    "Stack",
+    "HTML, CSS, JavaScript, Lenis"
+   ]
+  ],
+  "ov_h": "We turn ideas into digital reality. <span>The website had to show it first.</span>",
+  "ov_p": "Codhex Solutions is a software company I co-founded. We build custom software, ERP systems and automation, and sell six ready-made systems for gyms, phone shops, property, laundries, restaurants and supermarkets, to businesses in the UAE, Oman, India and Germany. As co-founder and tech lead, I designed and built the company website: one page that explains what we do, shows the products, sets out how each country is served and turns a visit into an enquiry.",
+  "ov_img": [
+   "/public/resources/case-studies/codhex-home.jpg",
+   "The homepage hero: a portal of stars standing in a lake at sunset."
+  ],
+  "challenge": [
+   "Selling software to very different businesses",
+   [
+    "A gym owner in Dubai, a phone shop in Kerala and a company in Germany each need to see their own business in the first minute.",
+    "Each country works with its own currency, tax and time zone, and the site has to show that we know the difference.",
+    "Most visitors arrive on a phone and want a demo or a price, not a long contact form."
+   ]
+  ],
+  "solution": [
+   "One calm page from first look to enquiry",
+   [
+    "A photo-led design with one strong headline, then sections for the company, the products, the services, the countries and the way we work, reachable from a floating icon bar.",
+    "Every product has a card that shows a small piece of its real interface, such as gym attendance, a phone-shop sale or a rental grid, and a page of its own.",
+    "A guided assistant collects name, email, country, interest and an optional message in a few taps, and sends them straight to the team."
+   ]
+  ],
+  "features": [
+   [
+    "chat",
+    "Codhex Assistant",
+    "A step-by-step chat that collects a lead in under a minute, checks the email, shows a summary before sending and falls back to a ready-written email if sending fails."
+   ],
+   [
+    "grid",
+    "Product showcase",
+    "A slider of the six ready-made systems, each with a live-looking interface card, a status such as Live or Early access and a link to its own page."
+   ],
+   [
+    "calendar",
+    "Where we work",
+    "One row per country with currency, tax rate and a live local clock, and a button that opens the assistant with that country already picked."
+   ]
+  ],
+  "phone": [
+   "/public/resources/case-studies/codhex-mobile.jpg",
+   "Built for the phone",
+   "Most enquiries start on a phone, so the hero keeps the headline, the text and both buttons above the fold, and the menu and assistant sit within thumb reach."
+  ],
+  "points": [
+   "Full-height photo hero",
+   "Menu and assistant within thumb reach",
+   "Assistant opens as a full panel"
+  ],
+  "gallery": [
+   [
+    "/public/resources/case-studies/codhex-products.jpg",
+    "Ready-made systems with a piece of each interface",
+    false
+   ],
+   [
+    "/public/resources/case-studies/codhex-regions.jpg",
+    "Currency, tax and local time for each country",
+    false
+   ],
+   [
+    "/public/resources/case-studies/codhex-assistant.jpg",
+    "The Codhex Assistant collecting an enquiry",
+    true
+   ]
+  ],
+  "tech": [
+   [
+    "Frontend",
+    "Hand-written HTML, CSS and JavaScript with no framework, Inter Tight and Geist type, and Lenis smooth scrolling."
+   ],
+   [
+    "Enquiries",
+    "The assistant and the contact form post to a small mail endpoint, with a hidden honeypot field against spam and an email fallback."
+   ],
+   [
+    "Details",
+    "Local clocks come from the browser’s time-zone support, product pages have clean URLs, and the catalogue is a downloadable PDF."
+   ],
+   [
+    "Hosting",
+    "Served through Cloudflare with security headers, live at codhexsolution.com."
+   ]
+  ],
+  "stack": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Lenis"
+  ],
+  "learned": "Showing beats telling. A small, honest piece of each product’s interface explains more than a paragraph of features, and asking one question at a time brings in more enquiries than a form that asks everything at once.",
+  "de": {
+   "label": "Web · Softwarefirma",
+   "summary": "Die Website von Codhex Solutions, einer Softwarefirma, die ich mitgegründet habe. Wir bauen individuelle Software, ERP und Automatisierung für Unternehmen in den VAE, im Oman, in Indien und in Deutschland.",
+   "meta0": "Mitgründer &amp; Tech Lead",
+   "meta1": "2026",
+   "meta2": "Softwarefirma",
+   "meta3": "HTML, CSS, JavaScript, Lenis",
+   "ov_h": "Ideen werden digitale Realität. <span>Die Website musste es zuerst zeigen.</span>",
+   "ov_p": "Codhex Solutions ist eine Softwarefirma, die ich mitgegründet habe. Wir bauen individuelle Software, ERP-Systeme und Automatisierung und verkaufen sechs fertige Systeme für Fitnessstudios, Handyläden, Immobilien, Wäschereien, Restaurants und Supermärkte an Unternehmen in den VAE, im Oman, in Indien und in Deutschland. Als Mitgründer und Tech Lead habe ich die Website der Firma gestaltet und gebaut: eine Seite, die erklärt, was wir tun, die Produkte zeigt, darlegt, wie wir jedes Land betreuen, und aus einem Besuch eine Anfrage macht.",
+   "ov_cap": "Der Hero der Startseite: ein Sternenportal in einem See bei Sonnenuntergang.",
+   "ch_t": "Software für sehr unterschiedliche Unternehmen verkaufen",
+   "ch0": "Ein Fitnessstudio in Dubai, ein Handyladen in Kerala und eine Firma in Deutschland müssen jeweils in der ersten Minute ihr eigenes Geschäft wiedererkennen.",
+   "ch1": "Jedes Land hat eigene Währung, Steuer und Zeitzone, und die Website muss zeigen, dass wir den Unterschied kennen.",
+   "ch2": "Die meisten Besucher kommen am Handy und wollen eine Demo oder einen Preis, kein langes Kontaktformular.",
+   "so_t": "Eine ruhige Seite vom ersten Blick bis zur Anfrage",
+   "so0": "Ein bildgeführtes Design mit einer starken Überschrift, danach Abschnitte zu Firma, Produkten, Leistungen, Ländern und Arbeitsweise, erreichbar über eine schwebende Icon-Leiste.",
+   "so1": "Jedes Produkt hat eine Karte mit einem kleinen Stück seiner echten Oberfläche, etwa Anwesenheit im Studio, ein Verkauf im Handyladen oder eine Mietübersicht, und eine eigene Seite.",
+   "so2": "Ein geführter Assistent fragt Name, E-Mail, Land, Interesse und eine optionale Nachricht mit wenigen Tipps ab und schickt sie direkt an das Team.",
+   "f0t": "Codhex Assistant",
+   "f0d": "Ein Chat Schritt für Schritt, der eine Anfrage in unter einer Minute aufnimmt, die E-Mail prüft, vor dem Senden eine Zusammenfassung zeigt und bei einem Fehler auf eine fertig formulierte E-Mail ausweicht.",
+   "f1t": "Produktübersicht",
+   "f1d": "Ein Slider mit den sechs fertigen Systemen, jedes mit einer Oberflächenkarte, einem Status wie Live oder Early Access und einem Link zur eigenen Seite.",
+   "f2t": "Wo wir arbeiten",
+   "f2d": "Eine Zeile pro Land mit Währung, Steuersatz und einer laufenden Ortszeit, dazu ein Button, der den Assistenten mit bereits gewähltem Land öffnet.",
+   "g0": "Fertige Systeme mit einem Stück ihrer Oberfläche",
+   "g1": "Währung, Steuer und Ortszeit für jedes Land",
+   "g2": "Der Codhex Assistant nimmt eine Anfrage auf",
+   "ph_h": "Für das Smartphone gebaut",
+   "ph_p": "Die meisten Anfragen beginnen am Handy, deshalb bleiben Überschrift, Text und beide Buttons im ersten Bildschirm, und Menü und Assistent liegen in Daumenreichweite.",
+   "pt0": "Foto-Hero in voller Höhe",
+   "pt1": "Menü und Assistent in Daumenreichweite",
+   "pt2": "Assistent öffnet sich als ganzes Panel",
+   "t0k": "Frontend",
+   "t0v": "Handgeschriebenes HTML, CSS und JavaScript ohne Framework, Schriften Inter Tight und Geist und Lenis-Smooth-Scrolling.",
+   "t1k": "Anfragen",
+   "t1v": "Assistent und Kontaktformular senden an einen kleinen Mail-Endpunkt, mit verstecktem Honeypot-Feld gegen Spam und einer E-Mail als Rückfall.",
+   "t2k": "Details",
+   "t2v": "Die Ortszeiten kommen aus der Zeitzonen-Unterstützung des Browsers, Produktseiten haben saubere URLs, und der Katalog ist ein PDF zum Herunterladen.",
+   "t3k": "Hosting",
+   "t3v": "Ausgeliefert über Cloudflare mit Sicherheits-Headern, live unter codhexsolution.com.",
+   "learned": "Zeigen schlägt Erklären. Ein kleines, ehrliches Stück der Oberfläche jedes Produkts sagt mehr als ein Absatz voller Funktionen, und eine Frage nach der anderen bringt mehr Anfragen als ein Formular, das alles auf einmal wissen will."
+  }
+ },
+ {
   "slug": "adash-architects",
   "title": "Adash Architects",
   "label": "Web · Architecture",

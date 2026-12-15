@@ -47,7 +47,8 @@
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
   "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
   "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-  "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "https://huggingface.co/blog/ibm-research/programmatic-inference"
  ],
  "photos": [
   2612056,
@@ -81,6 +82,7 @@
   9040686,
   424566,
   2676370,
-  74032
+  74032,
+  1839406
  ]
 }

@@ -1,168 +1,5 @@
 [
  {
-  "slug": "voltroute",
-  "title": "VoltRoute",
-  "label": "Data · EV route planning",
-  "summary": "A battery-aware EV route planner for Germany that decides where to charge and for how long, from real roads, weather and the official register of public chargers.",
-  "hero": "/public/resources/case-studies/voltroute-hero.jpg",
-  "thumb": "/public/resources/projects/voltroute-site.jpg",
-  "live": "https://voltev.abdulhabeeb.com/",
-  "meta": [
-   [
-    "Role",
-    "Full-stack development &amp; optimisation"
-   ],
-   [
-    "Timeline",
-    "2026"
-   ],
-   [
-    "Type",
-    "Personal project"
-   ],
-   [
-    "Stack",
-    "Next.js, FastAPI, PostGIS, MapLibre"
-   ]
-  ],
-  "ov_h": "Range anxiety is a planning problem. <span>So I built the planner.</span>",
-  "ov_p": "VoltRoute plans long electric-car trips in Germany and answers three questions: where to charge, how much to charge at each stop, and what the trip costs in time, energy and money. It works only from open data: real road routes and elevation, weather forecasts along the way, and the Bundesnetzagentur’s register of public chargers. I built it on my own, from the energy model and the optimiser to the API and the interface, and it explains every decision it makes.",
-  "ov_img": [
-   "/public/resources/case-studies/voltroute-home.jpg",
-   "Saarbrücken to Berlin in a BMW i4: two charging stops, with the route coloured by battery level."
-  ],
-  "challenge": [
-   "Range depends on everything at once",
-   [
-    "How far a car gets depends on speed, hills, wind, temperature and the car itself, so a fixed range figure is wrong on most trips.",
-    "Where to stop and how long to charge are linked: charging longer at one stop can save a whole stop later, and every charger has its own power and detour.",
-    "Open data has gaps, with no live charger availability, no traffic and no verified charging prices, and the app must not hide them."
-   ]
-  ],
-  "solution": [
-   "Physics, an exact optimiser and honest labels",
-   [
-    "A physics energy model drives every road segment, with rolling resistance, gradient, air drag with headwind, temperature, recuperation and heating or cooling.",
-    "A label-setting optimiser searches stops and charge levels together for four goals: fastest, cheapest, most efficient and fewest stops, then re-routes through the chosen chargers and checks the plan again.",
-    "Every gap in the data is labelled in the interface: prices are marked as assumed, and the app says when live availability isn’t available instead of making it up."
-   ]
-  ],
-  "features": [
-   [
-    "layers",
-    "Journey planner",
-    "Up to 8 stops, 13 catalogue cars or your own, battery and reserve settings, and a route coloured by battery level, with arrival charge, charging time and cost for every stop."
-   ],
-   [
-    "sliders",
-    "What-if simulator",
-    "Change temperature, wind, speed, start charge, battery health, passengers or price, and see how time, energy, stops and cost change against the original plan."
-   ],
-   [
-    "chart",
-    "Analytics and comparison",
-    "A cockpit that replays the trip point by point, consumption and elevation profiles, and the same journey planned for up to four cars side by side."
-   ]
-  ],
-  "phone": [
-   "/public/resources/case-studies/voltroute-mobile.jpg",
-   "Built for the phone",
-   "On a phone the map stays on top and the planner slides up as a sheet, with the main sections in a bar along the bottom."
-  ],
-  "points": [
-   "Planner as a bottom sheet",
-   "Navigation within thumb reach",
-   "Same features as on desktop"
-  ],
-  "gallery": [
-   [
-    "/public/resources/case-studies/voltroute-simulator.jpg",
-    "The what-if simulator on a winter morning",
-    false
-   ],
-   [
-    "/public/resources/case-studies/voltroute-compare.jpg",
-    "The same journey planned for three cars",
-    false
-   ],
-   [
-    "/public/resources/case-studies/voltroute-stations.jpg",
-    "72,650 charging sites from the Bundesnetzagentur register",
-    true
-   ]
-  ],
-  "tech": [
-   [
-    "Frontend",
-    "Next.js 16 and React 19 with MapLibre maps, TanStack Query and Zustand. The browser only calls the app’s own API, so no keys are exposed."
-   ],
-   [
-    "Backend",
-    "FastAPI on Python 3.12: routing and elevation from Valhalla, place search from Photon and weather from Open-Meteo, cached in Redis."
-   ],
-   [
-    "Data",
-    "The Bundesnetzagentur charger register, cleaned from 120,230 rows into 72,650 sites (19,623 with DC charging) and served from PostgreSQL with PostGIS."
-   ],
-   [
-    "Results",
-    "Saarbrücken to Berlin plans in about 1.2 seconds. A pruning rule cut one optimiser run from 253 to 2 seconds, and tests check it against exhaustive search."
-   ]
-  ],
-  "stack": [
-   "Next.js",
-   "React",
-   "MapLibre",
-   "FastAPI",
-   "Python",
-   "PostGIS",
-   "Redis"
-  ],
-  "learned": "Being exact matters less than being clear about what you don’t know. The optimiser is provably optimal for the choices it searches, but the trust comes from the labels: assumed prices, no live availability, and no machine-learning model until there is real driving data to train it on.",
-  "de": {
-   "label": "Data · E-Auto-Routenplanung",
-   "summary": "Ein Routenplaner für Elektroautos in Deutschland, der den Akkustand mitdenkt und entscheidet, wo und wie lange geladen wird, anhand echter Straßen, Wetterdaten und des offiziellen Ladesäulenregisters.",
-   "meta0": "Full-Stack-Entwicklung &amp; Optimierung",
-   "meta1": "2026",
-   "meta2": "Persönliches Projekt",
-   "meta3": "Next.js, FastAPI, PostGIS, MapLibre",
-   "ov_h": "Reichweitenangst ist ein Planungsproblem. <span>Also habe ich den Planer gebaut.</span>",
-   "ov_p": "VoltRoute plant lange Fahrten mit dem Elektroauto in Deutschland und beantwortet drei Fragen: wo geladen wird, wie viel an jedem Halt, und was die Fahrt an Zeit, Energie und Geld kostet. Es arbeitet nur mit offenen Daten: echten Straßenrouten und Höhenprofilen, Wettervorhersagen entlang der Strecke und dem Ladesäulenregister der Bundesnetzagentur. Ich habe es allein gebaut, vom Energiemodell und dem Optimierer bis zur API und der Oberfläche, und es erklärt jede Entscheidung, die es trifft.",
-   "ov_cap": "Saarbrücken nach Berlin mit einem BMW i4: zwei Ladestopps, die Route nach Akkustand eingefärbt.",
-   "ch_t": "Die Reichweite hängt von allem gleichzeitig ab",
-   "ch0": "Wie weit ein Auto kommt, hängt von Tempo, Steigung, Wind, Temperatur und dem Auto selbst ab, deshalb stimmt eine feste Reichweite auf den meisten Fahrten nicht.",
-   "ch1": "Wo man hält und wie lange man lädt, hängt zusammen: Länger laden an einem Halt kann später einen ganzen Halt sparen, und jede Ladesäule hat ihre eigene Leistung und ihren eigenen Umweg.",
-   "ch2": "Offene Daten haben Lücken: keine Live-Verfügbarkeit, kein Verkehr und keine geprüften Ladepreise, und die App darf sie nicht verstecken.",
-   "so_t": "Physik, ein exakter Optimierer und ehrliche Hinweise",
-   "so0": "Ein physikalisches Energiemodell rechnet jeden Straßenabschnitt durch, mit Rollwiderstand, Steigung, Luftwiderstand samt Gegenwind, Temperatur, Rekuperation sowie Heizen oder Kühlen.",
-   "so1": "Ein Label-Setting-Optimierer sucht Halte und Ladestände gemeinsam für vier Ziele: am schnellsten, am günstigsten, am effizientesten und mit den wenigsten Stopps. Danach wird über die gewählten Ladesäulen neu geroutet und der Plan noch einmal geprüft.",
-   "so2": "Jede Datenlücke ist in der Oberfläche gekennzeichnet: Preise sind als angenommen markiert, und die App sagt, wenn keine Live-Verfügbarkeit vorliegt, statt sie zu erfinden.",
-   "f0t": "Routenplaner",
-   "f0d": "Bis zu 8 Zwischenstopps, 13 Katalogautos oder ein eigenes, Einstellungen für Akku und Reserve und eine nach Akkustand eingefärbte Route, mit Ankunftsladestand, Ladezeit und Kosten für jeden Halt.",
-   "f1t": "Was-wäre-wenn-Simulator",
-   "f1d": "Temperatur, Wind, Tempo, Startladestand, Akkuzustand, Mitfahrer oder Preis ändern und sehen, wie sich Zeit, Energie, Stopps und Kosten gegenüber dem ursprünglichen Plan verändern.",
-   "f2t": "Analyse und Vergleich",
-   "f2d": "Ein Cockpit, das die Fahrt Punkt für Punkt abspielt, Verbrauchs- und Höhenprofile und dieselbe Fahrt für bis zu vier Autos nebeneinander.",
-   "g0": "Der Was-wäre-wenn-Simulator an einem Wintermorgen",
-   "g1": "Dieselbe Fahrt für drei Autos geplant",
-   "g2": "72.650 Ladestandorte aus dem Register der Bundesnetzagentur",
-   "ph_h": "Für das Smartphone gebaut",
-   "ph_p": "Auf dem Handy bleibt die Karte oben, der Planer schiebt sich von unten herein, und die wichtigsten Bereiche liegen in einer Leiste am unteren Rand.",
-   "pt0": "Planer als Bottom Sheet",
-   "pt1": "Navigation in Daumenreichweite",
-   "pt2": "Dieselben Funktionen wie am Desktop",
-   "t0k": "Frontend",
-   "t0v": "Next.js 16 und React 19 mit MapLibre-Karten, TanStack Query und Zustand. Der Browser ruft nur die eigene API auf, es liegen also keine Schlüssel offen.",
-   "t1k": "Backend",
-   "t1v": "FastAPI mit Python 3.12: Routen und Höhen von Valhalla, Ortssuche von Photon und Wetter von Open-Meteo, zwischengespeichert in Redis.",
-   "t2k": "Daten",
-   "t2v": "Das Ladesäulenregister der Bundesnetzagentur, bereinigt von 120.230 Zeilen auf 72.650 Standorte (19.623 mit DC-Laden), ausgeliefert aus PostgreSQL mit PostGIS.",
-   "t3k": "Ergebnisse",
-   "t3v": "Saarbrücken nach Berlin ist in etwa 1,2 Sekunden geplant. Eine Pruning-Regel hat einen Optimiererlauf von 253 auf 2 Sekunden verkürzt, und Tests prüfen ihn gegen eine vollständige Suche.",
-   "learned": "Genauigkeit zählt weniger als Klarheit darüber, was man nicht weiß. Der Optimierer ist für die Entscheidungen, die er durchsucht, nachweislich optimal, aber das Vertrauen kommt von den Hinweisen: angenommene Preise, keine Live-Verfügbarkeit und kein Machine-Learning-Modell, solange es keine echten Fahrdaten zum Trainieren gibt."
-  }
- },
- {
   "slug": "depower",
   "title": "depower",
   "label": "Data · Energy forecasting",
@@ -412,6 +249,169 @@
    "f3d": "Ein Chat-Assistent mit Claude Haiku, der aus der Live-Prognose und den Projektnotizen antwortet, auf Deutsch und Englisch, mit einem kleinen Maskottchen, das ihn öffnet.",
    "t5k": "Assistent",
    "t5v": "Claude Haiku über einen Cloudflare Worker, der für jede Frage die veröffentlichte Prognose und Bilanz zusammenfasst. Strukturierte Ausgaben filtern themenfremde Anfragen, Besucher haben fünf Fragen pro Tag, und die vier Vorschlagsfragen werden kostenlos direkt im Browser beantwortet."
+  }
+ },
+ {
+  "slug": "voltroute",
+  "title": "VoltRoute",
+  "label": "Data · EV route planning",
+  "summary": "A battery-aware EV route planner for Germany that decides where to charge and for how long, from real roads, weather and the official register of public chargers.",
+  "hero": "/public/resources/case-studies/voltroute-hero.jpg",
+  "thumb": "/public/resources/projects/voltroute-site.jpg",
+  "live": "https://voltev.abdulhabeeb.com/",
+  "meta": [
+   [
+    "Role",
+    "Full-stack development &amp; optimisation"
+   ],
+   [
+    "Timeline",
+    "2026"
+   ],
+   [
+    "Type",
+    "Personal project"
+   ],
+   [
+    "Stack",
+    "Next.js, FastAPI, PostGIS, MapLibre"
+   ]
+  ],
+  "ov_h": "Range anxiety is a planning problem. <span>So I built the planner.</span>",
+  "ov_p": "VoltRoute plans long electric-car trips in Germany and answers three questions: where to charge, how much to charge at each stop, and what the trip costs in time, energy and money. It works only from open data: real road routes and elevation, weather forecasts along the way, and the Bundesnetzagentur’s register of public chargers. I built it on my own, from the energy model and the optimiser to the API and the interface, and it explains every decision it makes.",
+  "ov_img": [
+   "/public/resources/case-studies/voltroute-home.jpg",
+   "Saarbrücken to Berlin in a BMW i4: two charging stops, with the route coloured by battery level."
+  ],
+  "challenge": [
+   "Range depends on everything at once",
+   [
+    "How far a car gets depends on speed, hills, wind, temperature and the car itself, so a fixed range figure is wrong on most trips.",
+    "Where to stop and how long to charge are linked: charging longer at one stop can save a whole stop later, and every charger has its own power and detour.",
+    "Open data has gaps, with no live charger availability, no traffic and no verified charging prices, and the app must not hide them."
+   ]
+  ],
+  "solution": [
+   "Physics, an exact optimiser and honest labels",
+   [
+    "A physics energy model drives every road segment, with rolling resistance, gradient, air drag with headwind, temperature, recuperation and heating or cooling.",
+    "A label-setting optimiser searches stops and charge levels together for four goals: fastest, cheapest, most efficient and fewest stops, then re-routes through the chosen chargers and checks the plan again.",
+    "Every gap in the data is labelled in the interface: prices are marked as assumed, and the app says when live availability isn’t available instead of making it up."
+   ]
+  ],
+  "features": [
+   [
+    "layers",
+    "Journey planner",
+    "Up to 8 stops, 13 catalogue cars or your own, battery and reserve settings, and a route coloured by battery level, with arrival charge, charging time and cost for every stop."
+   ],
+   [
+    "sliders",
+    "What-if simulator",
+    "Change temperature, wind, speed, start charge, battery health, passengers or price, and see how time, energy, stops and cost change against the original plan."
+   ],
+   [
+    "chart",
+    "Analytics and comparison",
+    "A cockpit that replays the trip point by point, consumption and elevation profiles, and the same journey planned for up to four cars side by side."
+   ]
+  ],
+  "phone": [
+   "/public/resources/case-studies/voltroute-mobile.jpg",
+   "Built for the phone",
+   "On a phone the map stays on top and the planner slides up as a sheet, with the main sections in a bar along the bottom."
+  ],
+  "points": [
+   "Planner as a bottom sheet",
+   "Navigation within thumb reach",
+   "Same features as on desktop"
+  ],
+  "gallery": [
+   [
+    "/public/resources/case-studies/voltroute-simulator.jpg",
+    "The what-if simulator on a winter morning",
+    false
+   ],
+   [
+    "/public/resources/case-studies/voltroute-compare.jpg",
+    "The same journey planned for three cars",
+    false
+   ],
+   [
+    "/public/resources/case-studies/voltroute-stations.jpg",
+    "72,650 charging sites from the Bundesnetzagentur register",
+    true
+   ]
+  ],
+  "tech": [
+   [
+    "Frontend",
+    "Next.js 16 and React 19 with MapLibre maps, TanStack Query and Zustand. The browser only calls the app’s own API, so no keys are exposed."
+   ],
+   [
+    "Backend",
+    "FastAPI on Python 3.12: routing and elevation from Valhalla, place search from Photon and weather from Open-Meteo, cached in Redis."
+   ],
+   [
+    "Data",
+    "The Bundesnetzagentur charger register, cleaned from 120,230 rows into 72,650 sites (19,623 with DC charging) and served from PostgreSQL with PostGIS."
+   ],
+   [
+    "Results",
+    "Saarbrücken to Berlin plans in about 1.2 seconds. A pruning rule cut one optimiser run from 253 to 2 seconds, and tests check it against exhaustive search."
+   ]
+  ],
+  "stack": [
+   "Next.js",
+   "React",
+   "MapLibre",
+   "FastAPI",
+   "Python",
+   "PostGIS",
+   "Redis"
+  ],
+  "learned": "Being exact matters less than being clear about what you don’t know. The optimiser is provably optimal for the choices it searches, but the trust comes from the labels: assumed prices, no live availability, and no machine-learning model until there is real driving data to train it on.",
+  "de": {
+   "label": "Data · E-Auto-Routenplanung",
+   "summary": "Ein Routenplaner für Elektroautos in Deutschland, der den Akkustand mitdenkt und entscheidet, wo und wie lange geladen wird, anhand echter Straßen, Wetterdaten und des offiziellen Ladesäulenregisters.",
+   "meta0": "Full-Stack-Entwicklung &amp; Optimierung",
+   "meta1": "2026",
+   "meta2": "Persönliches Projekt",
+   "meta3": "Next.js, FastAPI, PostGIS, MapLibre",
+   "ov_h": "Reichweitenangst ist ein Planungsproblem. <span>Also habe ich den Planer gebaut.</span>",
+   "ov_p": "VoltRoute plant lange Fahrten mit dem Elektroauto in Deutschland und beantwortet drei Fragen: wo geladen wird, wie viel an jedem Halt, und was die Fahrt an Zeit, Energie und Geld kostet. Es arbeitet nur mit offenen Daten: echten Straßenrouten und Höhenprofilen, Wettervorhersagen entlang der Strecke und dem Ladesäulenregister der Bundesnetzagentur. Ich habe es allein gebaut, vom Energiemodell und dem Optimierer bis zur API und der Oberfläche, und es erklärt jede Entscheidung, die es trifft.",
+   "ov_cap": "Saarbrücken nach Berlin mit einem BMW i4: zwei Ladestopps, die Route nach Akkustand eingefärbt.",
+   "ch_t": "Die Reichweite hängt von allem gleichzeitig ab",
+   "ch0": "Wie weit ein Auto kommt, hängt von Tempo, Steigung, Wind, Temperatur und dem Auto selbst ab, deshalb stimmt eine feste Reichweite auf den meisten Fahrten nicht.",
+   "ch1": "Wo man hält und wie lange man lädt, hängt zusammen: Länger laden an einem Halt kann später einen ganzen Halt sparen, und jede Ladesäule hat ihre eigene Leistung und ihren eigenen Umweg.",
+   "ch2": "Offene Daten haben Lücken: keine Live-Verfügbarkeit, kein Verkehr und keine geprüften Ladepreise, und die App darf sie nicht verstecken.",
+   "so_t": "Physik, ein exakter Optimierer und ehrliche Hinweise",
+   "so0": "Ein physikalisches Energiemodell rechnet jeden Straßenabschnitt durch, mit Rollwiderstand, Steigung, Luftwiderstand samt Gegenwind, Temperatur, Rekuperation sowie Heizen oder Kühlen.",
+   "so1": "Ein Label-Setting-Optimierer sucht Halte und Ladestände gemeinsam für vier Ziele: am schnellsten, am günstigsten, am effizientesten und mit den wenigsten Stopps. Danach wird über die gewählten Ladesäulen neu geroutet und der Plan noch einmal geprüft.",
+   "so2": "Jede Datenlücke ist in der Oberfläche gekennzeichnet: Preise sind als angenommen markiert, und die App sagt, wenn keine Live-Verfügbarkeit vorliegt, statt sie zu erfinden.",
+   "f0t": "Routenplaner",
+   "f0d": "Bis zu 8 Zwischenstopps, 13 Katalogautos oder ein eigenes, Einstellungen für Akku und Reserve und eine nach Akkustand eingefärbte Route, mit Ankunftsladestand, Ladezeit und Kosten für jeden Halt.",
+   "f1t": "Was-wäre-wenn-Simulator",
+   "f1d": "Temperatur, Wind, Tempo, Startladestand, Akkuzustand, Mitfahrer oder Preis ändern und sehen, wie sich Zeit, Energie, Stopps und Kosten gegenüber dem ursprünglichen Plan verändern.",
+   "f2t": "Analyse und Vergleich",
+   "f2d": "Ein Cockpit, das die Fahrt Punkt für Punkt abspielt, Verbrauchs- und Höhenprofile und dieselbe Fahrt für bis zu vier Autos nebeneinander.",
+   "g0": "Der Was-wäre-wenn-Simulator an einem Wintermorgen",
+   "g1": "Dieselbe Fahrt für drei Autos geplant",
+   "g2": "72.650 Ladestandorte aus dem Register der Bundesnetzagentur",
+   "ph_h": "Für das Smartphone gebaut",
+   "ph_p": "Auf dem Handy bleibt die Karte oben, der Planer schiebt sich von unten herein, und die wichtigsten Bereiche liegen in einer Leiste am unteren Rand.",
+   "pt0": "Planer als Bottom Sheet",
+   "pt1": "Navigation in Daumenreichweite",
+   "pt2": "Dieselben Funktionen wie am Desktop",
+   "t0k": "Frontend",
+   "t0v": "Next.js 16 und React 19 mit MapLibre-Karten, TanStack Query und Zustand. Der Browser ruft nur die eigene API auf, es liegen also keine Schlüssel offen.",
+   "t1k": "Backend",
+   "t1v": "FastAPI mit Python 3.12: Routen und Höhen von Valhalla, Ortssuche von Photon und Wetter von Open-Meteo, zwischengespeichert in Redis.",
+   "t2k": "Daten",
+   "t2v": "Das Ladesäulenregister der Bundesnetzagentur, bereinigt von 120.230 Zeilen auf 72.650 Standorte (19.623 mit DC-Laden), ausgeliefert aus PostgreSQL mit PostGIS.",
+   "t3k": "Ergebnisse",
+   "t3v": "Saarbrücken nach Berlin ist in etwa 1,2 Sekunden geplant. Eine Pruning-Regel hat einen Optimiererlauf von 253 auf 2 Sekunden verkürzt, und Tests prüfen ihn gegen eine vollständige Suche.",
+   "learned": "Genauigkeit zählt weniger als Klarheit darüber, was man nicht weiß. Der Optimierer ist für die Entscheidungen, die er durchsucht, nachweislich optimal, aber das Vertrauen kommt von den Hinweisen: angenommene Preise, keine Live-Verfügbarkeit und kein Machine-Learning-Modell, solange es keine echten Fahrdaten zum Trainieren gibt."
   }
  },
  {

@@ -25,7 +25,7 @@ DATA = os.path.join(HERE, 'data')
 NOT_FOUND_VERSION = '20261101c'
 
 # Bump when styles.css / case-study.css / case-charts.js change, so browsers fetch the new files.
-ASSET_VERSION = '20261206-no-ada'
+ASSET_VERSION = '20261218-case-ai'
 
 
 def load(name):
@@ -188,6 +188,8 @@ def page(p, nxt):
         {"@type": "ListItem", "position": 3, "name": strip_tags(p['title']), "item": url}]}
     ld = {"@context": "https://schema.org", "@graph": [work, crumbs]}
     scripts = SCRIPTS.replace('__PAGE_DE__', de_json).replace('__CHARTS__', charts_js)
+    # The AI summary and follow-up questions under the meta row (case-ai.js, answered by functions/api/case.js).
+    scripts += f'<script src="/case-ai.js?v={ASSET_VERSION}" data-slug="{p["slug"]}" defer></script>\n'
 
     return f'''<!doctype html>
 <html lang="en">

@@ -256,7 +256,7 @@
   "title": "VoltRoute",
   "label": "Data · EV route planning",
   "summary": "A battery-aware EV route planner for Germany that decides where to charge and for how long, from real roads, weather and the official register of public chargers.",
-  "hero": "/public/resources/case-studies/voltroute-hero.jpg",
+  "hero": "/public/resources/case-studies/voltroute-hero.jpg?v=2",
   "thumb": "/public/resources/projects/voltroute-site.jpg",
   "live": "https://voltev.abdulhabeeb.com/",
   "meta": [
@@ -280,7 +280,7 @@
   "ov_h": "Range anxiety is a planning problem. <span>So I built the planner.</span>",
   "ov_p": "VoltRoute plans long electric-car trips in Germany and answers three questions: where to charge, how much to charge at each stop, and what the trip costs in time, energy and money. It works only from open data: real road routes and elevation, weather forecasts along the way, and the Bundesnetzagentur’s register of public chargers. I built it on my own, from the energy model and the optimiser to the API and the interface, and it explains every decision it makes.",
   "ov_img": [
-   "/public/resources/case-studies/voltroute-home.jpg",
+   "/public/resources/case-studies/voltroute-home.jpg?v=2",
    "Saarbrücken to Berlin in a BMW i4: two charging stops, with the route coloured by battery level."
   ],
   "challenge": [
@@ -317,7 +317,7 @@
    ]
   ],
   "phone": [
-   "/public/resources/case-studies/voltroute-mobile.jpg",
+   "/public/resources/case-studies/voltroute-mobile.jpg?v=2",
    "Built for the phone",
    "On a phone the map stays on top and the planner slides up as a sheet, with the main sections in a bar along the bottom."
   ],
@@ -328,18 +328,23 @@
   ],
   "gallery": [
    [
-    "/public/resources/case-studies/voltroute-simulator.jpg",
+    "/public/resources/case-studies/voltroute-simulator.jpg?v=2",
     "The what-if simulator on a winter morning",
     false
    ],
    [
-    "/public/resources/case-studies/voltroute-compare.jpg",
+    "/public/resources/case-studies/voltroute-compare.jpg?v=2",
     "The same journey planned for three cars",
     false
    ],
    [
-    "/public/resources/case-studies/voltroute-stations.jpg",
-    "72,650 charging sites from the Bundesnetzagentur register",
+    "/public/resources/case-studies/voltroute-garage.jpg?v=2",
+    "The vehicle garage, with range, battery and charging specs for every car",
+    true
+   ],
+   [
+    "/public/resources/case-studies/voltroute-stations.jpg?v=2",
+    "Charging sites from the Bundesnetzagentur register, grouped on the map",
     true
    ]
   ],
@@ -397,7 +402,7 @@
    "f2d": "Ein Cockpit, das die Fahrt Punkt für Punkt abspielt, Verbrauchs- und Höhenprofile und dieselbe Fahrt für bis zu vier Autos nebeneinander.",
    "g0": "Der Was-wäre-wenn-Simulator an einem Wintermorgen",
    "g1": "Dieselbe Fahrt für drei Autos geplant",
-   "g2": "72.650 Ladestandorte aus dem Register der Bundesnetzagentur",
+   "g2": "Die Fahrzeuggarage mit Reichweite, Akku und Ladeleistung für jedes Auto",
    "ph_h": "Für das Smartphone gebaut",
    "ph_p": "Auf dem Handy bleibt die Karte oben, der Planer schiebt sich von unten herein, und die wichtigsten Bereiche liegen in einer Leiste am unteren Rand.",
    "pt0": "Planer als Bottom Sheet",
@@ -411,7 +416,8 @@
    "t2v": "Das Ladesäulenregister der Bundesnetzagentur, bereinigt von 120.230 Zeilen auf 72.650 Standorte (19.623 mit DC-Laden), ausgeliefert aus PostgreSQL mit PostGIS.",
    "t3k": "Ergebnisse",
    "t3v": "Saarbrücken nach Berlin ist in etwa 1,2 Sekunden geplant. Eine Pruning-Regel hat einen Optimiererlauf von 253 auf 2 Sekunden verkürzt, und Tests prüfen ihn gegen eine vollständige Suche.",
-   "learned": "Genauigkeit zählt weniger als Klarheit darüber, was man nicht weiß. Der Optimierer ist für die Entscheidungen, die er durchsucht, nachweislich optimal, aber das Vertrauen kommt von den Hinweisen: angenommene Preise, keine Live-Verfügbarkeit und kein Machine-Learning-Modell, solange es keine echten Fahrdaten zum Trainieren gibt."
+   "learned": "Genauigkeit zählt weniger als Klarheit darüber, was man nicht weiß. Der Optimierer ist für die Entscheidungen, die er durchsucht, nachweislich optimal, aber das Vertrauen kommt von den Hinweisen: angenommene Preise, keine Live-Verfügbarkeit und kein Machine-Learning-Modell, solange es keine echten Fahrdaten zum Trainieren gibt.",
+   "g3": "Ladestandorte aus dem Register der Bundesnetzagentur, auf der Karte gruppiert"
   }
  },
  {

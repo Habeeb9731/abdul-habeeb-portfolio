@@ -1,3 +1,9 @@
 /*.php* /404.html 404
 /projects /#projects 302
 /projects/ /#projects 302
+/projects/chick-bites/ /#projects 301
+/projects/chick-bites /#projects 301
+/projects/ecliniqs/ /#projects 301
+/projects/ecliniqs /#projects 301
+/projects/memorloop/ /#projects 301
+/projects/memorloop /#projects 301

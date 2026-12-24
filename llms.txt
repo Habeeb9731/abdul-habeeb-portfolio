@@ -25,9 +25,6 @@ Each project has a detailed case study at https://abdulhabeeb.com/projects/<name
 - [EDEN Smart Terrarium](https://eden.abdulhabeeb.com/): Smart dual-plant terrarium dashboard (PWA) built as a group project for the Interactive Systems course at Saarland University — live sensor readings, soil trends, and pump, fan, and grow-light controls. [Source](https://github.com/Habeeb9731/eden)
 - [GrandLense](https://grandlense.com): Media and photography portfolio for wedding photography, portfolio shoots, and creative services.
 - [Modern Luxury Interiors](https://modernluxury-design.com/): Website for a Dubai interior design firm.
-- [Ecliniqs](https://github.com/Habeeb9731/ecliniqs_deploy): Website for an online speech therapy provider based in Dubai.
-- [Chick Bites Shawarma](https://github.com/Habeeb9731/food-website): Responsive website for a café specializing in shawarmas and burgers.
-- MemorLoop: Desktop learning experience built around interactive flashcards and spaced repetition (UX / HCI project).
 
 ## Experience
 

@@ -421,6 +421,179 @@
   }
  },
  {
+  "slug": "my-room",
+  "title": "My Room",
+  "label": "3D · Smart home",
+  "summary": "A photorealistic 3D copy of my room that runs the real one. Click the lamp in the scene and the real lamp turns on, across 16 lights and devices.",
+  "hero": "/public/resources/case-studies/my-room-hero.jpg",
+  "thumb": "/public/resources/projects/my-room-site.jpg",
+  "live": "https://homerender.abdulhabeeb.com/",
+  "meta": [
+   [
+    "Role",
+    "Idea, art direction &amp; interaction design"
+   ],
+   [
+    "Built with",
+    "Claude Code, under my direction"
+   ],
+   [
+    "Type",
+    "Personal project"
+   ],
+   [
+    "Stack",
+    "Three.js, Swift, Python, Cloudflare"
+   ]
+  ],
+  "ov_h": "The room is the remote. <span>Point at the lamp, and it turns on.</span>",
+  "ov_p": "My Room is a Mac app that shows my own room as a photorealistic 3D scene and connects it to 16 real lights and devices. Click the lamp in the scene and the real lamp turns on; change a light by voice and the scene follows in about half a second. I came up with the idea, directed the art and the interaction, took the reference photos, set up the devices and tested everything in the real room, and built it with an AI coding assistant under my direction. The public demo has no connection to my home, and all its figures are made up.",
+  "ov_img": [
+   "/public/resources/case-studies/my-room-home.jpg",
+   "The room with five lights on, the light panel open and every device in a row along the bottom."
+  ],
+  "challenge": [
+   "Smart home apps are lists of names",
+   [
+    "My lights, fans, heating and screens were spread across apps, remotes and separate screens.",
+    "Smart home apps show a list of names, so you have to remember which bulb is “Light 3”. In a real room you just look at the lamp.",
+    "Infrared devices never report back, so an app that shows them as “on” can simply be wrong."
+   ]
+  ],
+  "solution": [
+   "Use the room itself as the interface",
+   [
+    "The scene looks like my real room, so I point at the thing I want to change, and it changes in both places.",
+    "Each lamp’s light and shadows are calculated in advance and mixed live, so every lamp can be dimmed and coloured on its own and the room still looks real.",
+    "Devices that can’t report back get one power button with no claimed state, and buttons say what a click will do instead of showing a state that may be wrong."
+   ]
+  ],
+  "features": [
+   [
+    "home",
+    "Click the real thing",
+    "Ceiling spots, two floor lamps with two lights each and the bed lamp, plus the PC fan, bed fan, monitor light, astronomy light and the radiator, whose dial turns on the model too."
+   ],
+   [
+    "sliders",
+    "Scenes and colour",
+    "One click sets the mood, from Morning to party mode. Every lamp can be dimmed and coloured on its own, and a lit lamp fills its marker with its own colour."
+   ],
+   [
+    "phone",
+    "Live state and screens",
+    "Lights changed by voice show up in about half a second. My phone, tablet and Windows laptop open live inside the room, and the window follows the real weather, sun and moon."
+   ]
+  ],
+  "phone": [
+   "/public/resources/case-studies/my-room-mobile.jpg",
+   "The room in your hand",
+   "The public demo works on a phone too: the room stays on top, with the light panel and every device within reach below."
+  ],
+  "points": [
+   "Same room, same controls",
+   "Scenes one tap away",
+   "A demo with made-up figures"
+  ],
+  "gallery": [
+   [
+    "/public/resources/case-studies/my-room-galaxy.jpg",
+    "The Galaxy scene, with the astronomy light on the ceiling",
+    false
+   ],
+   [
+    "/public/resources/case-studies/my-room-movie.jpg",
+    "The Movie scene: lamps off, monitor light on",
+    false
+   ],
+   [
+    "/public/resources/case-studies/my-room-laptop.jpg",
+    "My Windows laptop, opened live inside the room",
+    true
+   ],
+   [
+    "/public/resources/case-studies/my-room-above.jpg",
+    "The room from above, with a marker on every device",
+    true
+   ]
+  ],
+  "tech": [
+   [
+    "Scene",
+    "Three.js with custom shaders. Objects are modelled in code from my photos, the mouse from my own 3D scan, about 830,000 triangles in all. A virtual camera adds exposure, contact shadows and floor reflections."
+   ],
+   [
+    "App",
+    "A native Mac app in Swift runs the scene. A small local Python server passes each click to the right device."
+   ],
+   [
+    "Devices",
+    "Lights are switched directly over the home Wi-Fi. Fans, monitor light and heating go through the Tuya cloud. The public demo runs on Cloudflare Workers with no link to my home."
+   ],
+   [
+    "Results",
+    "Loading went from about 3 s to 1.2 s, memory from about 2.5 GB to 1 GB, and the first start after an update from a 50-second freeze to about 6 s."
+   ]
+  ],
+  "stack": [
+   "Three.js",
+   "GLSL",
+   "Swift",
+   "Python",
+   "C#",
+   "Tuya",
+   "Cloudflare Workers"
+  ],
+  "learned": "Honest states matter: if a device can’t report back, the interface should say so. Realism is mostly removing things, and less glow, grain and shine made the room more believable. And the best changes came from testing next to the actual lamp, like the lights that flicked back after a voice command because the bulbs sent old messages, now fixed with a fresh connection for every reading. Next step: live trams and buses outside the window.",
+  "de": {
+   "label": "3D · Smart Home",
+   "summary": "Eine fotorealistische 3D-Kopie meines Zimmers, die das echte steuert. Ein Klick auf die Lampe in der Szene schaltet die echte Lampe ein, bei 16 Lichtern und Geräten.",
+   "ui_meta1": "Entwickelt mit",
+   "meta0": "Idee, Art Direction &amp; Interaktionsdesign",
+   "meta1": "Claude Code, unter meiner Leitung",
+   "meta2": "Persönliches Projekt",
+   "meta3": "Three.js, Swift, Python, Cloudflare",
+   "ov_h": "Das Zimmer ist die Fernbedienung. <span>Auf die Lampe zeigen, und sie geht an.</span>",
+   "ov_p": "My Room ist eine Mac-App, die mein eigenes Zimmer als fotorealistische 3D-Szene zeigt und mit 16 echten Lichtern und Geräten verbindet. Ein Klick auf die Lampe in der Szene schaltet die echte Lampe ein; ändere ich ein Licht per Sprache, folgt die Szene nach etwa einer halben Sekunde. Die Idee, die Art Direction und die Interaktion, die Referenzfotos, die Einrichtung der Geräte und die Tests im echten Zimmer kamen von mir, gebaut habe ich es mit einem KI-Coding-Assistenten unter meiner Leitung. Die öffentliche Demo hat keine Verbindung zu meiner Wohnung, und alle Werte darin sind erfunden.",
+   "ov_cap": "Das Zimmer mit fünf eingeschalteten Lichtern, offenem Lichtpanel und allen Geräten in einer Reihe am unteren Rand.",
+   "ch_t": "Smart-Home-Apps sind Listen von Namen",
+   "ch0": "Meine Lichter, Ventilatoren, die Heizung und die Bildschirme waren über Apps, Fernbedienungen und einzelne Bildschirme verteilt.",
+   "ch1": "Smart-Home-Apps zeigen eine Liste von Namen, man muss sich also merken, welche Birne „Licht 3“ ist. Im echten Zimmer schaut man einfach auf die Lampe.",
+   "ch2": "Infrarotgeräte melden nie etwas zurück, eine App, die sie als „an“ zeigt, kann also schlicht falsch liegen.",
+   "so_t": "Das Zimmer selbst als Oberfläche",
+   "so0": "Die Szene sieht aus wie mein echtes Zimmer, also zeige ich auf das, was ich ändern will, und es ändert sich an beiden Orten.",
+   "so1": "Licht und Schatten jeder Lampe werden vorab berechnet und live gemischt, so lässt sich jede Lampe einzeln dimmen und einfärben, und das Zimmer sieht trotzdem echt aus.",
+   "so2": "Geräte, die nichts zurückmelden, bekommen einen Einschaltknopf ohne behaupteten Zustand, und Knöpfe sagen, was ein Klick tun wird, statt einen Zustand zu zeigen, der falsch sein kann.",
+   "f0t": "Auf das echte Ding klicken",
+   "f0d": "Deckenspots, zwei Stehlampen mit je zwei Lichtern und die Bettlampe, dazu PC-Ventilator, Bettventilator, Monitorlicht, Sternenlicht und die Heizung, deren Regler sich auch am Modell dreht.",
+   "f1t": "Szenen und Farbe",
+   "f1d": "Ein Klick setzt die Stimmung, von Morgen bis Party. Jede Lampe lässt sich einzeln dimmen und einfärben, und eine leuchtende Lampe füllt ihre Markierung mit ihrer eigenen Farbe.",
+   "f2t": "Live-Zustand und Bildschirme",
+   "f2d": "Per Sprache geänderte Lichter erscheinen nach etwa einer halben Sekunde. Mein Handy, Tablet und Windows-Laptop öffnen sich live im Zimmer, und das Fenster folgt dem echten Wetter, der Sonne und dem Mond.",
+   "g0": "Die Szene Galaxy, mit dem Sternenlicht an der Decke",
+   "g1": "Die Szene Movie: Lampen aus, Monitorlicht an",
+   "g2": "Mein Windows-Laptop, live im Zimmer geöffnet",
+   "g3": "Das Zimmer von oben, mit einer Markierung an jedem Gerät",
+   "ph_h": "Das Zimmer in der Hand",
+   "ph_p": "Die öffentliche Demo läuft auch auf dem Handy: Das Zimmer bleibt oben, das Lichtpanel und alle Geräte liegen darunter in Reichweite.",
+   "pt0": "Dasselbe Zimmer, dieselbe Bedienung",
+   "pt1": "Szenen mit einem Tippen",
+   "pt2": "Eine Demo mit erfundenen Werten",
+   "t0k": "Szene",
+   "t0v": "Three.js mit eigenen Shadern. Die Objekte sind im Code nach meinen Fotos modelliert, die Maus nach meinem eigenen 3D-Scan, insgesamt etwa 830.000 Dreiecke. Eine virtuelle Kamera ergänzt Belichtung, Kontaktschatten und Bodenspiegelungen.",
+   "t1k": "App",
+   "t1v": "Eine native Mac-App in Swift zeigt die Szene. Ein kleiner lokaler Python-Server gibt jeden Klick an das richtige Gerät weiter.",
+   "t2k": "Geräte",
+   "t2v": "Die Lichter werden direkt über das WLAN geschaltet. Ventilatoren, Monitorlicht und Heizung laufen über die Tuya-Cloud. Die öffentliche Demo läuft auf Cloudflare Workers ohne Verbindung zu meiner Wohnung.",
+   "t3k": "Ergebnisse",
+   "t3v": "Die Ladezeit sank von etwa 3 s auf 1,2 s, der Speicher von etwa 2,5 GB auf 1 GB, und der erste Start nach einem Update von 50 Sekunden Einfrieren auf etwa 6 s.",
+   "learned": "Ehrliche Zustände zählen: Wenn ein Gerät nichts zurückmeldet, sollte die Oberfläche das sagen. Realismus heißt vor allem weglassen, weniger Glühen, Körnung und Glanz machten das Zimmer glaubwürdiger. Und die besten Änderungen kamen vom Testen neben der echten Lampe, etwa die Lichter, die nach einem Sprachbefehl zurücksprangen, weil die Birnen alte Nachrichten schickten, jetzt behoben mit einer frischen Verbindung für jeden Messwert. Nächster Schritt: live Trams und Busse vor dem Fenster.",
+   "ui_open_live": "Demo öffnen"
+  },
+  "live_label": "Open demo",
+  "video": "/public/resources/videos/my-room.mp4"
+ },
+ {
   "slug": "apex-f1-analytics",
   "title": "APEX F1 Analytics",
   "label": "Data · F1 analytics",

@@ -25,7 +25,7 @@ DATA = os.path.join(HERE, 'data')
 NOT_FOUND_VERSION = '20261101c'
 
 # Bump when styles.css / case-study.css / case-charts.js change, so browsers fetch the new files.
-ASSET_VERSION = '20261218-case-ai'
+ASSET_VERSION = '20261224-video'
 
 
 def load(name):
@@ -129,8 +129,10 @@ def page(p, nxt):
     desc = strip_tags(p['summary'])
     links = ''
     if p.get('live'):
-        key = 'ui_open_proto' if p.get('live_label') else 'ui_open'
+        key = ('ui_open_proto' if p['live_label'] == 'Open prototype' else 'ui_open_live') if p.get('live_label') else 'ui_open'
         links += f'<a class="button is-solid" href="{p["live"]}" target="_blank" rel="noopener"><b class="btn-text" data-i18n="{key}">{p.get("live_label", "Open project")}</b> <span>↗</span></a>'
+    if p.get('video'):
+        links += f'<a class="button is-ghost" href="{p["video"]}" data-video="{p["video"]}" data-video-title="{html.escape(strip_tags(p["title"]))}"><b class="btn-text" data-i18n="ui_video">Watch video</b> <span>▶</span></a>'
     if p.get('repo'):
         links += f'<a class="button is-ghost" href="{p["repo"]}" target="_blank" rel="noopener">Repository <span>↗</span></a>'
     meta = ''.join(f'<div><dt data-i18n="ui_meta{i}">{k}</dt><dd data-i18n="meta{i}">{v}</dd></div>' for i, (k, v) in enumerate(p['meta']))
@@ -190,6 +192,8 @@ def page(p, nxt):
     scripts = SCRIPTS.replace('__PAGE_DE__', de_json).replace('__CHARTS__', charts_js)
     # The AI summary and follow-up questions under the meta row (case-ai.js, answered by functions/api/case.js).
     scripts += f'<script src="/case-ai.js?v={ASSET_VERSION}" data-slug="{p["slug"]}" defer></script>\n'
+    if p.get('video'):
+        scripts += f'<script src="/video-modal.js?v={ASSET_VERSION}" defer></script>\n'
 
     return f'''<!doctype html>
 <html lang="en">

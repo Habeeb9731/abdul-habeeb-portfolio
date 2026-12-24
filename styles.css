@@ -745,3 +745,16 @@ footer{container-type:inline-size;margin-top:clamp(80px,11vw,140px);padding:18px
   .pet-send{width:48px}
 }
 @media(prefers-reduced-motion:reduce){.pet-body,.pet-button::after,.pet-msg{animation:none!important}.pet-button,.pet-panel,.pet-bubble{transition:opacity .2s!important}}
+
+/* Project video player (opens over the page from a card's "Watch video" button) */
+.video-modal{width:min(1200px,92vw);max-width:none;max-height:none;padding:0;border:0;border-radius:20px;background:#000;overflow:visible;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.video-modal::backdrop{background:rgba(10,10,10,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.video-modal[open]{animation:video-in .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes video-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.video-modal video{display:block;width:100%;aspect-ratio:16/9;border-radius:20px;background:#000}
+.video-modal-close{position:absolute;top:-52px;right:0;display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.video-modal-close:hover{background:#fff;color:#151614}
+.video-modal-close svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media (max-width:640px){.video-modal{width:96vw;border-radius:14px}.video-modal video{border-radius:14px}}
+@media (prefers-reduced-motion:reduce){.video-modal[open]{animation:none}}
+.showcase-card[data-position="active"]{cursor:pointer}

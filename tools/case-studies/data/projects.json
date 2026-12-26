@@ -425,7 +425,7 @@
   "title": "APEX F1 Analytics",
   "label": "Data · F1 analytics",
   "summary": "A historical Formula 1 dashboard built on OpenF1 data — races, telemetry, tire strategy and championships, with an AI race analyst on top.",
-  "hero": "/public/resources/case-studies/apex-overview.jpg",
+  "hero": "/public/resources/case-studies/apex-garage.jpg",
   "thumb": "/public/resources/projects/apex-f1-analytics.jpg",
   "live": "https://apex.abdulhabeeb.com/",
   "repo": "https://github.com/Habeeb9731/apex-f1-analytics",
@@ -448,10 +448,10 @@
    ]
   ],
   "ov_h": "F1 produces huge amounts of data. <span>APEX turns a season of it into something you can actually read.</span>",
-  "ov_p": "OpenF1 publishes timing, positions, laps, stints and telemetry for every session since 2023 — but as raw API responses. APEX is a dashboard that turns that into season overviews, race replays, head-to-head driver comparisons, tire strategy charts and championship tables, with no account or paid API needed.",
+  "ov_p": "OpenF1 publishes timing, positions, laps, stints and telemetry for every session since 2023, but as raw API responses. APEX turns that into season overviews, race results, a telemetry lab for comparing two drivers, tire strategy charts and championship tables, with no account or paid API needed. A redesign gave every page its team’s colours and 2026 driver and car artwork, added a Garage with every car on the grid, and a German version.",
   "ov_img": [
-   "/public/resources/case-studies/apex-overview.jpg",
-   "Season overview — race winner, championship leaders and the full calendar at a glance."
+   "/public/resources/case-studies/apex-home.jpg",
+   "The home page: the race winner, their car and championship numbers, in their team’s colours."
   ],
   "challenge": [
    "Raw, heavy and inconsistent data",
@@ -477,8 +477,8 @@
    ],
    [
     "layers",
-    "Driver comparison",
-    "Head-to-head lap times and performance metrics for any two drivers."
+    "Telemetry lab",
+    "Speed, throttle, braking, revs and gears for any two drivers, five minutes at a time, side by side."
    ],
    [
     "sparkle",
@@ -487,34 +487,39 @@
    ]
   ],
   "phone": [
-   "/public/resources/case-studies/apex-mobile.jpg",
+   "/public/resources/case-studies/apex-phone.jpg",
    "Built for any screen",
-   "The whole dashboard collapses into a single-column layout with a slide-out sidebar, so race weekends can be followed from a phone."
+   "On a phone each page stacks into one column, with the driver and car up top and a full-screen menu for the rest."
   ],
   "points": [
-   "Slide-out sidebar replaces the desktop navigation",
-   "Cards stack into a single readable column",
+   "Full-screen menu replaces the desktop navigation",
+   "Charts and tables stack into one readable column",
    "Ask Apex stays one tap away"
   ],
   "gallery": [
    [
-    "/public/resources/case-studies/apex-race.jpg",
-    "Race explorer with classification and position changes",
+    "/public/resources/case-studies/apex-race-result.jpg",
+    "Race result, with the story of the race next to it",
     false
    ],
    [
-    "/public/resources/case-studies/apex-compare.jpg",
-    "Driver comparison — lap times side by side",
+    "/public/resources/case-studies/apex-drivers.jpg",
+    "Every driver of the season, in team colours",
     false
    ],
    [
-    "/public/resources/case-studies/apex-strategy.jpg",
-    "Tire strategy — every stint and compound across the race",
-    true
+    "/public/resources/case-studies/apex-championship.jpg",
+    "Drivers’ championship and how the points built up",
+    false
    ],
    [
-    "/public/resources/case-studies/apex-standings.jpg",
-    "Championship standings with points gaps",
+    "/public/resources/case-studies/apex-telemetry.jpg",
+    "Telemetry lab: two drivers, lap by lap",
+    false
+   ],
+   [
+    "/public/resources/case-studies/apex-tyres.jpg",
+    "Tire strategy: every stint, lap by lap, for every driver",
     true
    ]
   ],
@@ -525,7 +530,7 @@
    ],
    [
     "Frontend",
-    "React + TypeScript on Vite, TanStack Query for caching and cancellation."
+    "React + TypeScript on Vite, TanStack Query for caching and cancellation, Lenis for smooth scrolling and page transitions, and an English and German interface that follows the browser language."
    ],
    [
     "Backend",
@@ -588,8 +593,8 @@
    "meta2": "Persönliches Projekt",
    "meta3": "TypeScript, React, Node.js",
    "ov_h": "Die Formel 1 erzeugt enorme Datenmengen. <span>APEX macht aus einer ganzen Saison etwas, das man wirklich lesen kann.</span>",
-   "ov_p": "OpenF1 veröffentlicht seit 2023 Zeitnahme, Positionen, Runden, Stints und Telemetrie für jede Session – allerdings als rohe API-Antworten. APEX ist ein Dashboard, das daraus Saisonübersichten, Rennwiederholungen, Fahrervergleiche, Reifenstrategie-Diagramme und Meisterschaftstabellen macht, ohne Konto oder kostenpflichtige API.",
-   "ov_cap": "Saisonübersicht – Rennsieger, Meisterschaftsführende und der gesamte Kalender auf einen Blick.",
+   "ov_p": "OpenF1 veröffentlicht seit 2023 Zeitnahme, Positionen, Runden, Stints und Telemetrie für jede Session, allerdings als rohe API-Antworten. APEX macht daraus Saisonübersichten, Rennergebnisse, ein Telemetrie-Labor für den Vergleich zweier Fahrer, Reifenstrategie-Diagramme und Meisterschaftstabellen, ohne Konto oder kostenpflichtige API. Ein Redesign gab jeder Seite die Farben ihres Teams und Fahrer- und Autobilder der Saison 2026, dazu eine Garage mit jedem Auto im Feld und eine deutsche Version.",
+   "ov_cap": "Die Startseite: der Rennsieger, sein Auto und seine Meisterschaftszahlen, in den Farben seines Teams.",
    "ch_t": "Rohe, umfangreiche und inkonsistente Daten",
    "ch0": "Die Telemetrie einer einzigen Session kann pro Fahrer mehrere hunderttausend Datenpunkte umfassen.",
    "ch1": "Stände, Positionen und Wetterdaten kommen als separate Endpunkte mit Lücken und fehlenden Snapshots.",
@@ -600,28 +605,29 @@
    "so2": "Ask Apex läuft serverseitig mit Claude Haiku. Es antwortet anhand eines Schnappschusses der aktuellen Ansicht, verwirft themenfremde Fragen und gibt jedem Besucher fünf Fragen pro Tag – ohne Anmeldung und ohne gespeicherte IP-Adressen.",
    "f0t": "Rennexplorer",
    "f0d": "Session-Klassement, Positionswechsel und Runde-für-Runde-Verlauf für jeden Grand Prix.",
-   "f1t": "Fahrervergleich",
-   "f1d": "Direkter Rundenzeiten- und Leistungsvergleich für beliebige zwei Fahrer.",
+   "f1t": "Telemetrie-Labor",
+   "f1d": "Geschwindigkeit, Gas, Bremse, Drehzahl und Gang für zwei beliebige Fahrer, jeweils fünf Minuten, direkt nebeneinander.",
    "f2t": "Ask Apex",
    "f2d": "Ein KI-Rennanalyst mit Claude Haiku, der liest, was das Dashboard gerade zeigt, verständlich antwortet und die passende Seite öffnen oder den Grand Prix wechseln kann. Ohne Anmeldung.",
-   "g0": "Rennexplorer mit Klassement und Positionswechseln",
-   "g1": "Fahrervergleich – Rundenzeiten nebeneinander",
-   "g2": "Reifenstrategie – jeder Stint und jede Mischung im Rennen",
-   "g3": "Meisterschaftsstand mit Punkteabständen",
+   "g0": "Rennergebnis, mit der Geschichte des Rennens daneben",
+   "g1": "Alle Fahrer der Saison, in Teamfarben",
+   "g2": "Fahrerwertung und wie die Punkte zustande kamen",
+   "g3": "Telemetrie-Labor: zwei Fahrer, Runde für Runde",
    "ph_h": "Für jeden Bildschirm gemacht",
-   "ph_p": "Das gesamte Dashboard wird zu einem einspaltigen Layout mit ausklappbarer Seitenleiste, sodass man Rennwochenenden auch vom Handy verfolgen kann.",
-   "pt0": "Ausklappbare Seitenleiste ersetzt die Desktop-Navigation",
-   "pt1": "Karten werden zu einer gut lesbaren Spalte gestapelt",
+   "ph_p": "Auf dem Handy wird jede Seite zu einer Spalte, mit Fahrer und Auto oben und einem Vollbildmenü für den Rest.",
+   "pt0": "Vollbildmenü ersetzt die Desktop-Navigation",
+   "pt1": "Diagramme und Tabellen stapeln sich zu einer lesbaren Spalte",
    "pt2": "Ask Apex bleibt mit einem Tippen erreichbar",
    "t0k": "Daten",
    "t0v": "OpenF1-Historien-API (ab 2023) – Meetings, Sessions, Runden, Stints, Positionen, Telemetrie, Wetter.",
    "t1k": "Frontend",
-   "t1v": "React + TypeScript auf Vite, TanStack Query für Caching und Abbruch.",
+   "t1v": "React + TypeScript auf Vite, TanStack Query für Caching und Abbruch, Lenis für weiches Scrollen und Seitenübergänge, und eine englische und deutsche Oberfläche, die der Browsersprache folgt.",
    "t2k": "Backend",
    "t2v": "Node-Server mit einem OpenF1-Cache, der nach jedem Rennwochenende aktualisiert wird, dazu Ask Apex mit Claude Haiku. Besucherlimits und Fragenprotokoll liegen in SQLite.",
    "t3k": "Deployment",
    "t3v": "Docker, ausgeliefert über einen Cloudflare Tunnel unter apex.abdulhabeeb.com.",
-   "learned": "Die Arbeit mit echten Sportdaten besteht vor allem darin, zu entscheiden, was <em>nicht</em> geladen wird. Das Design um fensterbasierte, herunterskalierte Anfragen herum machte das Dashboard schnell – und lehrte mich, API-Limits als Designvorgabe und nicht als Nachgedanken zu behandeln."
+   "learned": "Die Arbeit mit echten Sportdaten besteht vor allem darin, zu entscheiden, was <em>nicht</em> geladen wird. Das Design um fensterbasierte, herunterskalierte Anfragen herum machte das Dashboard schnell – und lehrte mich, API-Limits als Designvorgabe und nicht als Nachgedanken zu behandeln.",
+   "g4": "Reifenstrategie: jeder Stint, Runde für Runde, für jeden Fahrer"
   }
  },
  {

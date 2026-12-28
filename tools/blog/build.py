@@ -186,6 +186,7 @@ def head(title, desc, url, image, ld, kind='website', charts=False):
   <link rel="stylesheet" href="/styles.css?v={cs.ASSET_VERSION}" />
 {case_css}  <link rel="stylesheet" href="/blog.css?v={BLOG_VERSION}" />
   <script>try{{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark-pre')}}catch(e){{}}</script>
+  <script defer src="https://stats.abdulhabeeb.com/s.js" data-website-id="e78ed5bf-90fc-4b20-9b2a-c5c45077b0c9" data-domains="abdulhabeeb.com,www.abdulhabeeb.com"></script>
 </head>
 '''
 

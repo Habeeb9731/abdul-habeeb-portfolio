@@ -217,6 +217,7 @@ def page(p, nxt):
   <link rel="stylesheet" href="/styles.css?v={ASSET_VERSION}" />
   <link rel="stylesheet" href="/case-study.css?v={ASSET_VERSION}" />
   <script>try{{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark-pre')}}catch(e){{}}</script>
+  <script defer src="https://stats.abdulhabeeb.com/s.js" data-website-id="e78ed5bf-90fc-4b20-9b2a-c5c45077b0c9" data-domains="abdulhabeeb.com,www.abdulhabeeb.com"></script>
 </head>
 <body>
 <main class="cs-page">
@@ -331,6 +332,7 @@ def not_found_page():
   <link rel="stylesheet" href="/404.css?v={NOT_FOUND_VERSION}" />
   <link rel="preload" as="image" href="/public/resources/404/lost-monster.webp" />
   <script>try{{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark-pre')}}catch(e){{}}</script>
+  <script defer src="https://stats.abdulhabeeb.com/s.js" data-website-id="e78ed5bf-90fc-4b20-9b2a-c5c45077b0c9" data-domains="abdulhabeeb.com,www.abdulhabeeb.com"></script>
 </head>
 <body>
 <main class="page nf-page">

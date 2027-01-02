@@ -385,3 +385,15 @@ section.cs-ai{padding:0;display:grid;grid-template-columns:minmax(0,1.25fr) minm
 .cs-ai-left:empty{display:none}
 @media(max-width:900px){section.cs-ai{grid-template-columns:1fr}.cs-ai-chat{border-left:0;border-top:1px solid var(--line)}}
 @media(prefers-reduced-motion:reduce){.cs-ai-sum span,.cs-ai-msg span,.cs-ai-points li,.cs-ai-msg.is-wait i,.cs-ai.is-loading .cs-ai-sum i{animation:none}}
+
+/* first screenshot doubles as the video preview */
+.cs-video{position:relative;display:block;cursor:pointer;color:inherit;text-decoration:none}
+.cs-video img{transition:transform .5s cubic-bezier(.2,.7,.2,1),filter .3s}
+.cs-video:hover img,.cs-video:focus-visible img{transform:scale(1.012);filter:brightness(.92)}
+.cs-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(ellipse at center,rgba(2,6,21,.18),rgba(2,6,21,0) 60%);pointer-events:none}
+.cs-play-btn{display:grid;place-items:center;width:clamp(64px,7vw,92px);aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:0 18px 40px -12px rgba(2,6,21,.45),0 0 0 10px rgba(255,255,255,.22);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.cs-play-btn svg{width:38%;height:38%;margin-left:6%;fill:#0b0d12}
+.cs-play-label{padding:7px 14px;border-radius:999px;background:rgba(11,13,18,.78);color:#fff;font-size:.82rem;letter-spacing:.01em;backdrop-filter:blur(6px)}
+.cs-video:hover .cs-play-btn,.cs-video:focus-visible .cs-play-btn{transform:scale(1.08)}
+.cs-video:focus-visible{outline:3px solid var(--accent,#2563eb);outline-offset:-3px}
+@media (prefers-reduced-motion:reduce){.cs-video img,.cs-play-btn{transition:none}}

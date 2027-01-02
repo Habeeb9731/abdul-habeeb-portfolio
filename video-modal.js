@@ -1,5 +1,6 @@
 // Plays a project video in a large player over the page. Any link with
 // data-video="<mp4 url>" opens it; Esc, the close button or a click outside closes it.
+// An optional data-video-de="<mp4 url>" is played instead while the page is in German.
 (() => {
   const d = document.createElement('dialog');
   if (!d.showModal) return; // very old browsers just follow the link to the video
@@ -17,7 +18,8 @@
     e.preventDefault();
     e.stopPropagation();
     d.setAttribute('aria-label', (a.dataset.videoTitle || 'Project') + ' video');
-    v.src = a.dataset.video;
+    const de = document.documentElement.lang === 'de' && a.dataset.videoDe;
+    v.src = de || a.dataset.video;
     d.showModal();
     v.play().catch(() => {});
   }, true);
